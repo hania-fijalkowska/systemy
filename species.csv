@@ -1,0 +1,476 @@
+﻿id,latin_name,polish_name,category,status,tier,breeding,search_name,genus,col_key,col_name,col_status,col_match_type,needs_review
+1,Oxyura leucocephala,sterniczka,A,Z,2,non-breeding,Oxyura leucocephala,Oxyura,4BMPJ,Oxyura leucocephala,ACCEPTED,EXACT,False
+2,Cygnus olor,łabędź niemy,A,L,1,breeding >100 pairs,Cygnus olor,Cygnus,32ZQB,Cygnus olor,ACCEPTED,EXACT,False
+3,Cygnus columbianus,łabędź czarnodzioby,A,P,1,non-breeding,Cygnus columbianus,Cygnus,32ZQ6,Cygnus columbianus,ACCEPTED,EXACT,False
+4,Cygnus cygnus,łabędź krzykliwy,A,L,1,breeding >100 pairs,Cygnus cygnus,Cygnus,32ZQ7,Cygnus cygnus,ACCEPTED,EXACT,False
+5,Branta bernicla,bernikla obrożna,A,P,1,non-breeding,Branta bernicla,Branta,N749,Branta bernicla,ACCEPTED,EXACT,False
+6,Branta ruficollis,bernikla rdzawoszyja,A,P,1,non-breeding,Branta ruficollis,Branta,N74F,Branta ruficollis,ACCEPTED,EXACT,False
+7,Branta canadensis,bernikla kanadyjska,C,l P,1,breeding <=100 pairs,Branta canadensis,Branta,5WRC3,Branta canadensis,ACCEPTED,EXACT,False
+8,Branta leucopsis,bernikla białolica,A,P,1,non-breeding,Branta leucopsis,Branta,N74C,Branta leucopsis,ACCEPTED,EXACT,False
+9,Anser anser,gęgawa,A,L,1,breeding >100 pairs,Anser anser,Anser,679X7,Anser anser,ACCEPTED,EXACT,False
+10,Anser erythropus,gęś mała,A,P,1,non-breeding,Anser erythropus,Anser,66Y94,Anser erythropus,ACCEPTED,EXACT,False
+11,Anser albifrons,gęś białoczelna,A,P,1,non-breeding,Anser albifrons,Anser,679WV,Anser albifrons,ACCEPTED,EXACT,False
+12,Anser serrirostris,gęś tundrowa,A,P,1,non-breeding,Anser serrirostris,Anser,9HH6D,Anser serrirostris,ACCEPTED,EXACT,False
+13,Anser brachyrhynchus,gęś krótkodzioba,A,P,1,non-breeding,Anser brachyrhynchus,Anser,5V9X4,Anser brachyrhynchus,ACCEPTED,EXACT,False
+14,Anser fabalis,gęś zbożowa,A,P,1,non-breeding,Anser fabalis,Anser,679WS,Anser fabalis,ACCEPTED,EXACT,False
+15,Aix galericulata,mandarynka,C,l P,1,breeding <=100 pairs,Aix galericulata,Aix,5TV4F,Aix galericulata,ACCEPTED,EXACT,False
+16,Alopochen aegyptiaca,gęsiówka egipska,C,l P,1,breeding <=100 pairs,Alopochen aegyptiaca,Alopochen,C5KM,Alopochen aegyptiaca,ACCEPTED,EXACT,False
+17,Tadorna tadorna,ohar,A,L,1,breeding >100 pairs,Tadorna tadorna,Tadorna,54GHV,Tadorna tadorna,ACCEPTED,EXACT,False
+18,Tadorna ferruginea,kazarka rdzawa,A,(l) P,1,non-breeding,Tadorna ferruginea,Tadorna,54GHT,Tadorna ferruginea,ACCEPTED,EXACT,False
+19,Clangula hyemalis,lodówka,A,P,1,non-breeding,Clangula hyemalis,Clangula,5YVVD,Clangula hyemalis,ACCEPTED,EXACT,False
+20,Polysticta stelleri,birginiak,A,Z,2,non-breeding,Polysticta stelleri,Polysticta,4LNG5,Polysticta stelleri,ACCEPTED,EXACT,False
+21,Somateria spectabilis,turkan,A,Z,2,non-breeding,Somateria spectabilis,Somateria,4Y8FV,Somateria spectabilis,ACCEPTED,EXACT,False
+22,Somateria mollissima,edredon,A,l P,1,breeding <=100 pairs,Somateria mollissima,Somateria,6Z4ZB,Somateria mollissima,ACCEPTED,EXACT,False
+23,Histrionicus histrionicus,kamieniuszka,A,z,3,non-breeding,Histrionicus histrionicus,Histrionicus,3M5LV,Histrionicus histrionicus,ACCEPTED,EXACT,False
+24,Melanitta nigra,markaczka,A,P,1,non-breeding,Melanitta nigra,Melanitta,3Z83C,Melanitta nigra,ACCEPTED,EXACT,False
+25,Melanitta americana,markaczka amerykańska,A,Z,2,non-breeding,Melanitta americana,Melanitta,3Z839,Melanitta americana,ACCEPTED,EXACT,False
+26,Melanitta fusca,uhla,A,P,1,non-breeding,Melanitta fusca,Melanitta,3Z83B,Melanitta fusca,ACCEPTED,EXACT,False
+27,Melanitta stejnegeri,uhla azjatycka,A,Z,2,non-breeding,Melanitta stejnegeri,Melanitta,9J2N4,Melanitta stejnegeri,ACCEPTED,EXACT,False
+28,Bucephala clangula,gągoł,A,L,1,breeding >100 pairs,Bucephala clangula,Bucephala,NM25,Bucephala clangula,ACCEPTED,EXACT,False
+29,Mergellus albellus,bielaczek,A,P,1,non-breeding,Mergellus albellus,Mergellus,3ZTRF,Mergellus albellus,ACCEPTED,EXACT,False
+30,Mergus serrator,szlachar,A,(l) P,1,non-breeding,Mergus serrator,Mergus,3ZTRQ,Mergus serrator,ACCEPTED,EXACT,False
+31,Mergus merganser,nurogęś,A,L,1,breeding >100 pairs,Mergus merganser,Mergus,3ZTRN,Mergus merganser,ACCEPTED,EXACT,False
+32,Netta rufina,hełmiatka,A,l P,1,breeding <=100 pairs,Netta rufina,Netta,479P3,Netta rufina,ACCEPTED,EXACT,False
+33,Aythya nyroca,podgorzałka,A,L,1,breeding >100 pairs,Aythya nyroca,Aythya,K56Y,Aythya nyroca,ACCEPTED,EXACT,False
+34,Aythya ferina,głowienka,A,L,1,breeding >100 pairs,Aythya ferina,Aythya,K56T,Aythya ferina,ACCEPTED,EXACT,False
+35,Aythya collaris,czerniczka,A,Z,2,non-breeding,Aythya collaris,Aythya,K56S,Aythya collaris,ACCEPTED,EXACT,False
+36,Aythya fuligula,czernica,A,L,1,breeding >100 pairs,Aythya fuligula,Aythya,5VYJV,Aythya fuligula,ACCEPTED,EXACT,False
+37,Aythya affinis,ogorzałka mała,A,z,3,non-breeding,Aythya affinis,Aythya,K56N,Aythya affinis,ACCEPTED,EXACT,False
+38,Aythya marila,ogorzałka,A,(l) P,1,non-breeding,Aythya marila,Aythya,K56W,Aythya marila,ACCEPTED,EXACT,False
+39,Sibirionetta formosa,bajkałówka,A,z,3,non-breeding,Sibirionetta formosa,Sibirionetta,9HKDN,Sibirionetta formosa,ACCEPTED,EXACT,False
+40,Spatula querquedula,cyranka,A,L,1,breeding >100 pairs,Spatula querquedula,Spatula,9HKHG,Spatula querquedula,ACCEPTED,EXACT,False
+41,Spatula discors,cyranka modroskrzydła,A,Z,2,non-breeding,Spatula discors,Spatula,9HKHF,Spatula discors,ACCEPTED,EXACT,False
+42,Spatula clypeata,płaskonos,A,L,1,breeding >100 pairs,Spatula clypeata,Spatula,9HKHD,Spatula clypeata,ACCEPTED,EXACT,False
+43,Mareca strepera,krakwa,A,L,1,breeding >100 pairs,Mareca strepera,Mareca,9HJGV,Mareca strepera,ACCEPTED,EXACT,False
+44,Mareca penelope,świstun,A,l P,1,breeding <=100 pairs,Mareca penelope,Mareca,9HJGS,Mareca penelope,ACCEPTED,EXACT,False
+45,Mareca americana,świstun amerykański,A,Z,2,non-breeding,Mareca americana,Mareca,3Y3C6,Mareca americana,ACCEPTED,EXACT,False
+46,Anas platyrhynchos,krzyżówka,A,L,1,breeding >100 pairs,Anas platyrhynchos,Anas,DGP6,Anas platyrhynchos,ACCEPTED,EXACT,False
+47,Anas acuta,rożeniec,A,l P,1,breeding <=100 pairs,Anas acuta,Anas,DGMX,Anas acuta,ACCEPTED,EXACT,False
+48,Anas crecca,cyraneczka,A,L,1,breeding >100 pairs,Anas crecca,Anas,DGND,Anas crecca,ACCEPTED,EXACT,False
+49,Tetrastes bonasia,jarząbek,A,L,1,breeding >100 pairs,Tetrastes bonasia,Tetrastes,55SK5,Tetrastes bonasia,ACCEPTED,EXACT,False
+50,Lagopus lagopus,pardwa mszarna,B,(z),3,non-breeding,Lagopus lagopus,Lagopus,3RXR6,Lagopus lagopus,ACCEPTED,EXACT,False
+51,Tetrao urogallus,głuszec,A,L,1,breeding >100 pairs,Tetrao urogallus,Tetrao,55QS7,Tetrao urogallus,ACCEPTED,EXACT,False
+52,Lyrurus tetrix,cietrzew,A,L,1,breeding >100 pairs,Lyrurus tetrix,Lyrurus,3WTTR,Lyrurus tetrix,ACCEPTED,EXACT,False
+53,Perdix perdix,kuropatwa,A,L,1,breeding >100 pairs,Perdix perdix,Perdix,6V58Q,Perdix perdix,ACCEPTED,EXACT,False
+54,Phasianus colchicus,bażant,C,L,1,breeding >100 pairs,Phasianus colchicus,Phasianus,4FWMN,Phasianus colchicus,ACCEPTED,EXACT,False
+55,Coturnix coturnix,przepiórka,A,L,1,breeding >100 pairs,Coturnix coturnix,Coturnix,YYSJ,Coturnix coturnix,ACCEPTED,EXACT,False
+56,Phoenicopterus roseus,flaming różowy,A,Z,2,non-breeding,Phoenicopterus roseus,Phoenicopterus,4GKQ5,Phoenicopterus roseus,ACCEPTED,EXACT,False
+57,Tachybaptus ruficollis,perkozek,A,L,1,breeding >100 pairs,Tachybaptus ruficollis,Tachybaptus,54C7M,Tachybaptus ruficollis,ACCEPTED,EXACT,False
+58,Podilymbus podiceps,perkoz grubodzioby,A,z,3,non-breeding,Podilymbus podiceps,Podilymbus,4KPPM,Podilymbus podiceps,ACCEPTED,EXACT,False
+59,Podiceps auritus,perkoz rogaty,A,l P,1,breeding <=100 pairs,Podiceps auritus,Podiceps,4KPNN,Podiceps auritus,ACCEPTED,EXACT,False
+60,Podiceps grisegena,perkoz rdzawoszyi,A,L,1,breeding >100 pairs,Podiceps grisegena,Podiceps,4KPNX,Podiceps grisegena,ACCEPTED,EXACT,False
+61,Podiceps cristatus,perkoz dwuczuby,A,L,1,breeding >100 pairs,Podiceps cristatus,Podiceps,782YB,Podiceps cristatus,ACCEPTED,EXACT,False
+62,Podiceps nigricollis,zausznik,A,L,1,breeding >100 pairs,Podiceps nigricollis,Podiceps,4KPP4,Podiceps nigricollis,ACCEPTED,EXACT,False
+63,Otis tarda,drop,A,(l) Z,2,non-breeding,Otis tarda,Otis,4B729,Otis tarda,ACCEPTED,EXACT,False
+64,Chlamydotis macqueenii,hubara arabska,A,z,3,non-breeding,Chlamydotis macqueenii,Chlamydotis,69WT7,Chlamydotis macqueenii,ACCEPTED,EXACT,False
+65,Tetrax tetrax,strepet,A,(l) Z,2,non-breeding,Tetrax tetrax,Tetrax,55TXX,Tetrax tetrax,ACCEPTED,EXACT,False
+66,Cuculus canorus,kukułka,A,L,1,breeding >100 pairs,Cuculus canorus,Cuculus,6BPL3,Cuculus canorus,ACCEPTED,EXACT,False
+67,Syrrhaptes paradoxus,pustynnik,A,(l) Z,2,non-breeding,Syrrhaptes paradoxus,Syrrhaptes,543VL,Syrrhaptes paradoxus,ACCEPTED,EXACT,False
+68,Streptopelia orientalis,turkawka wschodnia,A,z,3,non-breeding,Streptopelia orientalis,Streptopelia,6ZXQ7,Streptopelia orientalis,ACCEPTED,EXACT,False
+69,Streptopelia turtur,turkawka,A,L,1,breeding >100 pairs,Streptopelia turtur,Streptopelia,6ZXPY,Streptopelia turtur,ACCEPTED,EXACT,False
+70,Streptopelia decaocto,sierpówka,A,L,1,breeding >100 pairs,Streptopelia decaocto,Streptopelia,6ZXPP,Streptopelia decaocto,ACCEPTED,EXACT,False
+71,Columba palumbus,grzywacz,A,L,1,breeding >100 pairs,Columba palumbus,Columba,XBGG,Columba palumbus,ACCEPTED,EXACT,False
+72,Columba livia forma urbana,gołąb miejski,C,L,1,breeding >100 pairs,Columba livia,Columba,XBFW,Columba livia,ACCEPTED,EXACT,False
+73,Columba oenas,siniak,A,L,1,breeding >100 pairs,Columba oenas,Columba,5ZQ9C,Columba oenas,ACCEPTED,EXACT,False
+74,Antigone canadensis,żuraw kanadyjski,A,z,3,non-breeding,Antigone canadensis,Antigone,CND6Y,Antigone canadensis,ACCEPTED,EXACT,False
+75,Grus virgo,żuraw stepowy,A,z,3,non-breeding,Grus virgo,Grus,CNWNW,Grus virgo,ACCEPTED,EXACT,False
+76,Grus grus,żuraw,A,L,1,breeding >100 pairs,Grus grus,Grus,3HFDF,Grus grus,ACCEPTED,EXACT,False
+77,Rallus aquaticus,wodnik,A,L,1,breeding >100 pairs,Rallus aquaticus,Rallus,4RB9P,Rallus aquaticus,ACCEPTED,EXACT,False
+78,Crex crex,derkacz,A,L,1,breeding >100 pairs,Crex crex,Crex,ZFFP,Crex crex,ACCEPTED,EXACT,False
+79,Porzana porzana,kropiatka,A,L,1,breeding >100 pairs,Porzana porzana,Porzana,4M2R8,Porzana porzana,ACCEPTED,EXACT,False
+80,Gallinula chloropus,kokoszka,A,L,1,breeding >100 pairs,Gallinula chloropus,Gallinula,3F6VX,Gallinula chloropus,ACCEPTED,EXACT,False
+81,Fulica atra,łyska,A,L,1,breeding >100 pairs,Fulica atra,Fulica,6K3W6,Fulica atra,ACCEPTED,EXACT,False
+82,Zapornia parva,zielonka,A,L,1,breeding >100 pairs,Zapornia parva,Zapornia,CPPDW,Zapornia parva,ACCEPTED,EXACT,False
+83,Zapornia pusilla,karliczka,A,l Z,1,breeding <=100 pairs,Zapornia pusilla,Zapornia,CPPDY,Zapornia pusilla,ACCEPTED,EXACT,False
+84,Burhinus oedicnemus,kulon,A,(l) Z,2,non-breeding,Burhinus oedicnemus,Burhinus,NXG9,Burhinus oedicnemus,ACCEPTED,EXACT,False
+85,Recurvirostra avosetta,szablodziób,A,l P,1,breeding <=100 pairs,Recurvirostra avosetta,Recurvirostra,4RP59,Recurvirostra avosetta,ACCEPTED,EXACT,False
+86,Himantopus himantopus,szczudłak,A,l P,1,breeding <=100 pairs,Himantopus himantopus,Himantopus,3LXZ5,Himantopus himantopus,ACCEPTED,EXACT,False
+87,Haematopus ostralegus,ostrygojad,A,l P,1,breeding <=100 pairs,Haematopus ostralegus,Haematopus,3J8XQ,Haematopus ostralegus,ACCEPTED,EXACT,False
+88,Pluvialis squatarola,siewnica,A,P,1,non-breeding,Pluvialis squatarola,Pluvialis,4KKPY,Pluvialis squatarola,ACCEPTED,EXACT,False
+89,Pluvialis apricaria,siewka złota,A,(l) P,1,non-breeding,Pluvialis apricaria,Pluvialis,4KKPV,Pluvialis apricaria,ACCEPTED,EXACT,False
+90,Pluvialis dominica,siewka szara,A,Z,2,non-breeding,Pluvialis dominica,Pluvialis,4KKPW,Pluvialis dominica,ACCEPTED,EXACT,False
+91,Pluvialis fulva,siewka złotawa,A,Z,2,non-breeding,Pluvialis fulva,Pluvialis,4KKPX,Pluvialis fulva,ACCEPTED,EXACT,False
+92,Eudromias morinellus,mornel,A,(l) P,1,non-breeding,Eudromias morinellus,Eudromias,TMX9,Charadrius morinellus,SYNONYM,EXACT,False
+93,Charadrius hiaticula,sieweczka obrożna,A,L,1,breeding >100 pairs,Charadrius hiaticula,Charadrius,TMWY,Charadrius hiaticula,ACCEPTED,EXACT,False
+94,Thinornis dubius,sieweczka rzeczna,A,L,1,breeding >100 pairs,Thinornis dubius,Thinornis,5XPL5,Charadrius dubius,SYNONYM,EXACT,False
+95,Vanellus vanellus,czajka,A,L,1,breeding >100 pairs,Vanellus vanellus,Vanellus,7FFJL,Vanellus vanellus,ACCEPTED,EXACT,False
+96,Vanellus spinosus,czajka szponiasta,A,z,3,non-breeding,Vanellus spinosus,Vanellus,7FFK2,Vanellus spinosus,ACCEPTED,EXACT,False
+97,Vanellus gregarius,czajka towarzyska,A,Z,2,non-breeding,Vanellus gregarius,Vanellus,7FFJ4,Vanellus gregarius,ACCEPTED,EXACT,False
+98,Vanellus leucurus,czajka stepowa,A,Z,2,non-breeding,Vanellus leucurus,Vanellus,7FFJB,Vanellus leucurus,ACCEPTED,EXACT,False
+99,Anarhynchus asiaticus,sieweczka długonoga,A,z,3,non-breeding,Anarhynchus asiaticus,Anarhynchus,TMWN,Charadrius asiaticus,SYNONYM,EXACT,False
+100,Anarhynchus atrifrons,sieweczka tybetańska,A,z,3,non-breeding,Anarhynchus atrifrons,Anarhynchus,9J2PX,Charadrius atrifrons,ACCEPTED,EXACT,False
+101,Anarhynchus leschenaultii,sieweczka pustynna,A,Z,2,non-breeding,Anarhynchus leschenaultii,Anarhynchus,TMX2,Charadrius leschenaultii,SYNONYM,EXACT,False
+102,Anarhynchus alexandrinus,sieweczka morska,A,l Z,1,breeding <=100 pairs,Anarhynchus alexandrinus,Anarhynchus,TMWL,Charadrius alexandrinus,SYNONYM,EXACT,False
+103,Numenius phaeopus,kulik mniejszy,A,P,1,non-breeding,Numenius phaeopus,Numenius,483T6,Numenius phaeopus,ACCEPTED,EXACT,False
+104,Numenius tenuirostris,kulik cienkodzioby,A,z,3,non-breeding,Numenius tenuirostris,Numenius,483T8,Numenius tenuirostris,ACCEPTED,EXACT,False
+105,Numenius arquata,kulik wielki,A,L,1,breeding >100 pairs,Numenius arquata,Numenius,483SZ,Numenius arquata,ACCEPTED,EXACT,False
+106,Limosa lapponica,szlamnik,A,P,1,non-breeding,Limosa lapponica,Limosa,6QFD3,Limosa lapponica,ACCEPTED,EXACT,False
+107,Limosa limosa,rycyk,A,L,1,breeding >100 pairs,Limosa limosa,Limosa,72FCR,Limosa limosa,ACCEPTED,EXACT,False
+108,Limnodromus scolopaceus,szlamiec długodzioby,A,Z,2,non-breeding,Limnodromus scolopaceus,Limnodromus,72DFK,Limnodromus scolopaceus,ACCEPTED,EXACT,False
+109,Lymnocryptes minimus,bekasik,A,(l) P,1,non-breeding,Lymnocryptes minimus,Lymnocryptes,3WSC2,Lymnocryptes minimus,ACCEPTED,EXACT,False
+110,Scolopax rusticola,słonka,A,L,1,breeding >100 pairs,Scolopax rusticola,Scolopax,4VS4Z,Scolopax rusticola,ACCEPTED,EXACT,False
+111,Gallinago media,dubelt,A,L,1,breeding >100 pairs,Gallinago media,Gallinago,6K9FQ,Gallinago media,ACCEPTED,EXACT,False
+112,Gallinago gallinago,kszyk,A,L,1,breeding >100 pairs,Gallinago gallinago,Gallinago,3F6V9,Gallinago gallinago,ACCEPTED,EXACT,False
+113,Xenus cinereus,terekia,A,Z,2,non-breeding,Xenus cinereus,Xenus,5CBY8,Xenus cinereus,ACCEPTED,EXACT,False
+114,Actitis hypoleucos,brodziec piskliwy,A,L,1,breeding >100 pairs,Actitis hypoleucos,Actitis,64QTG,Actitis hypoleucos,ACCEPTED,EXACT,False
+115,Actitis macularius,brodziec plamisty,A,Z,2,non-breeding,Actitis macularius,Actitis,64R5G,Actitis macularius,ACCEPTED,EXACT,False
+116,Phalaropus fulicarius,płatkonóg płaskodzioby,A,Z,2,non-breeding,Phalaropus fulicarius,Phalaropus,4FRHR,Phalaropus fulicarius,ACCEPTED,EXACT,False
+117,Phalaropus lobatus,płatkonóg szydłodzioby,A,P,1,non-breeding,Phalaropus lobatus,Phalaropus,4FRHS,Phalaropus lobatus,ACCEPTED,EXACT,False
+118,Tringa ochropus,samotnik,A,L,1,breeding >100 pairs,Tringa ochropus,Tringa,58VJC,Tringa ochropus,ACCEPTED,EXACT,False
+119,Tringa stagnatilis,brodziec pławny,A,l P,1,breeding <=100 pairs,Tringa stagnatilis,Tringa,58VJG,Tringa stagnatilis,ACCEPTED,EXACT,False
+120,Tringa glareola,łęczak,A,l P,1,breeding <=100 pairs,Tringa glareola,Tringa,58VJ4,Tringa glareola,ACCEPTED,EXACT,False
+121,Tringa totanus,krwawodziób,A,L,1,breeding >100 pairs,Tringa totanus,Tringa,58VJH,Tringa totanus,ACCEPTED,EXACT,False
+122,Tringa flavipes,brodziec żółtonogi,A,z,3,non-breeding,Tringa flavipes,Tringa,58VJ3,Tringa flavipes,ACCEPTED,EXACT,False
+123,Tringa erythropus,brodziec śniady,A,P,1,non-breeding,Tringa erythropus,Tringa,58VJ2,Tringa erythropus,ACCEPTED,EXACT,False
+124,Tringa nebularia,kwokacz,A,P,1,non-breeding,Tringa nebularia,Tringa,58VJB,Tringa nebularia,ACCEPTED,EXACT,False
+125,Tringa melanoleuca,brodziec piegowaty,A,z,3,non-breeding,Tringa melanoleuca,Tringa,7D59V,Tringa melanoleuca,ACCEPTED,EXACT,False
+126,Arenaria interpres,kamusznik,A,P,1,non-breeding,Arenaria interpres,Arenaria,67RLB,Arenaria interpres,ACCEPTED,EXACT,False
+127,Calidris canutus,biegus rdzawy,A,P,1,non-breeding,Calidris canutus,Calidris,PK44,Calidris canutus,ACCEPTED,EXACT,False
+128,Calidris tenuirostris,biegus wielki,A,z,3,non-breeding,Calidris tenuirostris,Calidris,PK4L,Calidris tenuirostris,ACCEPTED,EXACT,False
+129,Calidris pugnax,batalion,A,l P,1,breeding <=100 pairs,Calidris pugnax,Calidris,9HCHQ,Calidris pugnax,ACCEPTED,EXACT,False
+130,Calidris acuminata,biegus ostrosterny,A,z,3,non-breeding,Calidris acuminata,Calidris,PK3Y,Calidris acuminata,ACCEPTED,EXACT,False
+131,Calidris falcinellus,biegus płaskodzioby,A,P,1,non-breeding,Calidris falcinellus,Calidris,9HKB9,Calidris falcinellus,ACCEPTED,EXACT,False
+132,Calidris ferruginea,biegus krzywodzioby,A,P,1,non-breeding,Calidris ferruginea,Calidris,PK47,Calidris ferruginea,ACCEPTED,EXACT,False
+133,Calidris temminckii,biegus mały,A,P,1,non-breeding,Calidris temminckii,Calidris,PK4K,Calidris temminckii,ACCEPTED,EXACT,False
+134,Calidris subruficollis,biegus płowy,A,Z,2,non-breeding,Calidris subruficollis,Calidris,9HCHR,Calidris subruficollis,ACCEPTED,EXACT,False
+135,Calidris alba,piaskowiec,A,P,1,non-breeding,Calidris alba,Calidris,PK3Z,Calidris alba,ACCEPTED,EXACT,False
+136,Calidris alpina,biegus zmienny,A,(l) P,1,non-breeding,Calidris alpina,Calidris,PK42,Calidris alpina,ACCEPTED,EXACT,False
+137,Calidris maritima,biegus morski,A,Z,2,non-breeding,Calidris maritima,Calidris,695XN,Calidris maritima,ACCEPTED,EXACT,False
+138,Calidris bairdii,biegus długoskrzydły,A,z,3,non-breeding,Calidris bairdii,Calidris,PK43,Calidris bairdii,ACCEPTED,EXACT,False
+139,Calidris melanotos,biegus arktyczny,A,Z,2,non-breeding,Calidris melanotos,Calidris,PK4C,Calidris melanotos,ACCEPTED,EXACT,False
+140,Calidris pusilla,biegus tundrowy,A,z,3,non-breeding,Calidris pusilla,Calidris,PK4G,Calidris pusilla,ACCEPTED,EXACT,False
+141,Calidris minuta,biegus malutki,A,P,1,non-breeding,Calidris minuta,Calidris,PK4D,Calidris minuta,ACCEPTED,EXACT,False
+142,Calidris minutilla,biegus karłowaty,A,z,3,non-breeding,Calidris minutilla,Calidris,6969N,Calidris minutilla,ACCEPTED,EXACT,False
+143,Calidris fuscicollis,biegus białorzytny,A,Z,2,non-breeding,Calidris fuscicollis,Calidris,PK48,Calidris fuscicollis,ACCEPTED,EXACT,False
+144,Glareola nordmanni,żwirowiec stepowy,A,Z,2,non-breeding,Glareola nordmanni,Glareola,3G5XD,Glareola nordmanni,ACCEPTED,EXACT,False
+145,Glareola pratincola,żwirowiec łąkowy,A,Z,2,non-breeding,Glareola pratincola,Glareola,3G5XG,Glareola pratincola,ACCEPTED,EXACT,False
+146,Stercorarius parasiticus,wydrzyk ostrosterny,A,P,1,non-breeding,Stercorarius parasiticus,Stercorarius,52D8N,Stercorarius parasiticus,ACCEPTED,EXACT,False
+147,Stercorarius longicaudus,wydrzyk długosterny,A,Z,2,non-breeding,Stercorarius longicaudus,Stercorarius,52D8L,Stercorarius longicaudus,ACCEPTED,EXACT,False
+148,Stercorarius pomarinus,wydrzyk tęposterny,A,Z,2,non-breeding,Stercorarius pomarinus,Stercorarius,52D8P,Stercorarius pomarinus,ACCEPTED,EXACT,False
+149,Stercorarius skua,wydrzyk wielki,A,Z,2,non-breeding,Stercorarius skua,Stercorarius,52D8Q,Stercorarius skua,ACCEPTED,EXACT,False
+150,Fratercula arctica,maskonur,A,Z,2,non-breeding,Fratercula arctica,Fratercula,6JMR3,Fratercula arctica,ACCEPTED,EXACT,False
+151,Cepphus grylle,nurnik,A,P,1,non-breeding,Cepphus grylle,Cepphus,SFVL,Cepphus grylle,ACCEPTED,EXACT,False
+152,Alca torda,alka,A,P,1,non-breeding,Alca torda,Alca,BGZW,Alca torda,ACCEPTED,EXACT,False
+153,Alle alle,alczyk,A,Z,2,non-breeding,Alle alle,Alle,BTFY,Alle alle,ACCEPTED,EXACT,False
+154,Uria lomvia,nurzyk polarny,A,z,3,non-breeding,Uria lomvia,Uria,7DS6X,Uria lomvia,ACCEPTED,EXACT,False
+155,Uria aalge,nurzyk,A,P,1,non-breeding,Uria aalge,Uria,7DS6Y,Uria aalge,ACCEPTED,EXACT,False
+156,Sternula albifrons,rybitwa białoczelna,A,L,1,breeding >100 pairs,Sternula albifrons,Sternula,52G25,Sternula albifrons,ACCEPTED,EXACT,False
+157,Hydroprogne caspia,rybitwa wielkodzioba,A,l P,1,breeding <=100 pairs,Hydroprogne caspia,Hydroprogne,3N8ZF,Hydroprogne caspia,ACCEPTED,EXACT,False
+158,Gelochelidon nilotica,rybitwa krótkodzioba,A,Z,2,non-breeding,Gelochelidon nilotica,Gelochelidon,3FJY7,Gelochelidon nilotica,ACCEPTED,EXACT,False
+159,Chlidonias hybrida,rybitwa białowąsa,A,L,1,breeding >100 pairs,Chlidonias hybrida,Chlidonias,5XX6Q,Chlidonias hybrida,ACCEPTED,EXACT,False
+160,Chlidonias leucopterus,rybitwa białoskrzydła,A,L,1,breeding >100 pairs,Chlidonias leucopterus,Chlidonias,5Y96Q,Chlidonias leucopterus,ACCEPTED,EXACT,False
+161,Chlidonias niger,rybitwa czarna,A,L,1,breeding >100 pairs,Chlidonias niger,Chlidonias,5Y972,Chlidonias niger,ACCEPTED,EXACT,False
+162,Thalasseus sandvicensis,rybitwa czubata,A,L,1,breeding >100 pairs,Thalasseus sandvicensis,Thalasseus,7C5FT,Thalasseus sandvicensis,ACCEPTED,EXACT,False
+163,Sterna paradisaea,rybitwa popielata,A,(l) P,1,non-breeding,Sterna paradisaea,Sterna,6ZSDC,Sterna paradisaea,ACCEPTED,EXACT,False
+164,Sterna hirundo,rybitwa rzeczna,A,L,1,breeding >100 pairs,Sterna hirundo,Sterna,6ZSCT,Sterna hirundo,ACCEPTED,EXACT,False
+165,Sterna dougallii,rybitwa różowa,A,z,3,non-breeding,Sterna dougallii,Sterna,6ZSB2,Sterna dougallii,ACCEPTED,EXACT,False
+166,Hydrocoloeus minutus,mewa mała,A,(l) P,1,non-breeding,Hydrocoloeus minutus,Hydrocoloeus,6MJWG,Hydrocoloeus minutus,ACCEPTED,EXACT,False
+167,Rhodostethia rosea,mewa różowa,A,z,3,non-breeding,Rhodostethia rosea,Rhodostethia,4SJLX,Rhodostethia rosea,ACCEPTED,EXACT,False
+168,Rissa tridactyla,mewa trójpalczasta,A,P,1,non-breeding,Rissa tridactyla,Rissa,4T594,Rissa tridactyla,ACCEPTED,EXACT,False
+169,Xema sabini,mewa obrożna,A,Z,2,non-breeding,Xema sabini,Xema,7G8T5,Xema sabini,ACCEPTED,EXACT,False
+170,Pagophila eburnea,mewa modrodzioba,A,z,3,non-breeding,Pagophila eburnea,Pagophila,4BZM9,Pagophila eburnea,ACCEPTED,EXACT,False
+171,Chroicocephalus genei,mewa cienkodzioba,A,Z,2,non-breeding,Chroicocephalus genei,Chroicocephalus,5YGFP,Chroicocephalus genei,ACCEPTED,EXACT,False
+172,Chroicocephalus ridibundus,śmieszka,A,L,1,breeding >100 pairs,Chroicocephalus ridibundus,Chroicocephalus,5YGFK,Chroicocephalus ridibundus,ACCEPTED,EXACT,False
+173,Leucophaeus atricilla,mewa karaibska,A,z,3,non-breeding,Leucophaeus atricilla,Leucophaeus,7253D,Leucophaeus atricilla,ACCEPTED,EXACT,False
+174,Ichthyaetus ichthyaetus,orlica,A,Z,2,non-breeding,Ichthyaetus ichthyaetus,Ichthyaetus,6N5PH,Ichthyaetus ichthyaetus,ACCEPTED,EXACT,False
+175,Ichthyaetus audouinii,mewa śródziemnomorska,A,z,3,non-breeding,Ichthyaetus audouinii,Ichthyaetus,6N5PM,Ichthyaetus audouinii,ACCEPTED,EXACT,False
+176,Ichthyaetus melanocephalus,mewa czarnogłowa,A,l P,1,breeding <=100 pairs,Ichthyaetus melanocephalus,Ichthyaetus,6N5PG,Ichthyaetus melanocephalus,ACCEPTED,EXACT,False
+177,Larus delawarensis,mewa delawarska,A,Z,2,non-breeding,Larus delawarensis,Larus,3SBQ4,Larus delawarensis,ACCEPTED,EXACT,False
+178,Larus canus,mewa siwa,A,L,1,breeding >100 pairs,Larus canus,Larus,3SBPZ,Larus canus,ACCEPTED,EXACT,False
+179,Larus cachinnans,mewa białogłowa,A,L,1,breeding >100 pairs,Larus cachinnans,Larus,3SBPX,Larus cachinnans,ACCEPTED,EXACT,False
+180,Larus smithsonianus,mewa popielata,A,z,3,non-breeding,Larus smithsonianus,Larus,3SBR8,Larus smithsonianus,ACCEPTED,EXACT,False
+181,Larus argentatus,mewa srebrzysta,A,L,1,breeding >100 pairs,Larus argentatus,Larus,3SBPN,Larus argentatus,ACCEPTED,EXACT,False
+182,Larus michahellis,mewa romańska,A,l P,1,breeding <=100 pairs,Larus michahellis,Larus,3SBQP,Larus michahellis,ACCEPTED,EXACT,False
+183,Larus marinus,mewa siodłata,A,P,1,non-breeding,Larus marinus,Larus,3SBQM,Larus marinus,ACCEPTED,EXACT,False
+184,Larus hyperboreus,mewa blada,A,Z,2,non-breeding,Larus hyperboreus,Larus,3SBQG,Larus hyperboreus,ACCEPTED,EXACT,False
+185,Larus fuscus,mewa żółtonoga,A,l P,1,breeding <=100 pairs,Larus fuscus,Larus,3SBQ9,Larus fuscus,ACCEPTED,EXACT,False
+186,Larus schistisagus,mewa ochocka,A,z,3,non-breeding,Larus schistisagus,Larus,3SBR4,Larus schistisagus,ACCEPTED,EXACT,False
+187,Larus glaucoides,mewa polarna,A,Z,2,non-breeding,Larus glaucoides,Larus,3SBQC,Larus glaucoides,ACCEPTED,EXACT,False
+188,Gavia stellata,nur rdzawoszyi,A,P,1,non-breeding,Gavia stellata,Gavia,3FFP8,Gavia stellata,ACCEPTED,EXACT,False
+189,Gavia immer,lodowiec,A,Z,2,non-breeding,Gavia immer,Gavia,3FFP6,Gavia immer,ACCEPTED,EXACT,False
+190,Gavia adamsii,nur białodzioby,A,Z,2,non-breeding,Gavia adamsii,Gavia,3FFP4,Gavia adamsii,ACCEPTED,EXACT,False
+191,Gavia pacifica,nur pacyficzny,A,z,3,non-breeding,Gavia pacifica,Gavia,3FFP7,Gavia pacifica,ACCEPTED,EXACT,False
+192,Gavia arctica,nur czarnoszyi,A,(l) P,1,non-breeding,Gavia arctica,Gavia,3FFP5,Gavia arctica,ACCEPTED,EXACT,False
+193,Hydrobates pelagicus,nawałnik burzowy,A,Z,2,non-breeding,Hydrobates pelagicus,Hydrobates,3N5B2,Hydrobates pelagicus,ACCEPTED,EXACT,False
+194,Hydrobates leucorhous,nawałnik duży,A,Z,2,non-breeding,Hydrobates leucorhous,Hydrobates,D5KF8,Hydrobates leucorhous,ACCEPTED,EXACT,False
+195,Fulmarus glacialis,fulmar,A,Z,2,non-breeding,Fulmarus glacialis,Fulmarus,6K3X3,Fulmarus glacialis,ACCEPTED,EXACT,False
+196,Calonectris diomedea,burzyk żółtodzioby,A,z,3,non-breeding,Calonectris diomedea,Calonectris,PYXH,Calonectris diomedea,ACCEPTED,EXACT,False
+197,Ardenna grisea,burzyk szary,A,Z,2,non-breeding,Ardenna grisea,Ardenna,D5KCJ,Ardenna grisea,ACCEPTED,EXACT,False
+198,Puffinus puffinus,burzyk północny,A,z,3,non-breeding,Puffinus puffinus,Puffinus,4QFY4,Puffinus puffinus,ACCEPTED,EXACT,False
+199,Ciconia nigra,bocian czarny,A,L,1,breeding >100 pairs,Ciconia nigra,Ciconia,5YTSK,Ciconia nigra,ACCEPTED,EXACT,False
+200,Ciconia ciconia,bocian biały,A,L,1,breeding >100 pairs,Ciconia ciconia,Ciconia,5Z5T3,Ciconia ciconia,ACCEPTED,EXACT,False
+201,Morus bassanus,głuptak,A,Z,2,non-breeding,Morus bassanus,Morus,7436N,Morus bassanus,ACCEPTED,EXACT,False
+202,Sula leucogaster,głuptak białobrzuchy,A,z,3,non-breeding,Sula leucogaster,Sula,53FBG,Sula leucogaster,ACCEPTED,EXACT,False
+203,Microcarbo pygmaeus,kormoran mały,A,l Z,1,breeding <=100 pairs,Microcarbo pygmaeus,Microcarbo,D5K8J,Microcarbo pygmaeus,ACCEPTED,EXACT,False
+204,Gulosus aristotelis,kormoran czubaty,A,z,3,non-breeding,Gulosus aristotelis,Gulosus,D5JSP,Gulosus aristotelis,ACCEPTED,EXACT,False
+205,Phalacrocorax carbo,kormoran,A,L,1,breeding >100 pairs,Phalacrocorax carbo,Phalacrocorax,4FQQC,Phalacrocorax carbo,ACCEPTED,EXACT,False
+206,Plegadis falcinellus,ibis kasztanowaty,A,Z,2,non-breeding,Plegadis falcinellus,Plegadis,4K62L,Plegadis falcinellus,ACCEPTED,EXACT,False
+207,Platalea leucorodia,warzęcha,A,Z,2,non-breeding,Platalea leucorodia,Platalea,4JMRD,Platalea leucorodia,ACCEPTED,EXACT,False
+208,Pelecanus onocrotalus,pelikan różowy,A,Z,2,non-breeding,Pelecanus onocrotalus,Pelecanus,75YWG,Pelecanus onocrotalus,ACCEPTED,EXACT,False
+209,Pelecanus crispus,pelikan kędzierzawy,A,Z,2,non-breeding,Pelecanus crispus,Pelecanus,75Z8F,Pelecanus crispus,ACCEPTED,EXACT,False
+210,Botaurus stellaris,bąk,A,L,1,breeding >100 pairs,Botaurus stellaris,Botaurus,MMYM,Botaurus stellaris,ACCEPTED,EXACT,False
+211,Botaurus minutus,bączek,A,L,1,breeding >100 pairs,Botaurus minutus,Botaurus,CR8MD,Botaurus minutus,ACCEPTED,EXACT,False
+212,Egretta garzetta,czapla nadobna,A,l P,1,breeding <=100 pairs,Egretta garzetta,Egretta,6DYRB,Egretta garzetta,ACCEPTED,EXACT,False
+213,Nycticorax nycticorax,ślepowron,A,L,1,breeding >100 pairs,Nycticorax nycticorax,Nycticorax,485KR,Nycticorax nycticorax,ACCEPTED,EXACT,False
+214,Ardeola ralloides,czapla modronosa,A,Z,2,non-breeding,Ardeola ralloides,Ardeola,GCML,Ardeola ralloides,ACCEPTED,EXACT,False
+215,Ardea alba,czapla biała,A,L,1,breeding >100 pairs,Ardea alba,Ardea,GCHR,Ardea alba,ACCEPTED,EXACT,False
+216,Ardea ibis,czapla złotawa,A,Z,2,non-breeding,Ardea ibis,Ardea,CPZZL,Ardea ibis,ACCEPTED,EXACT,False
+217,Ardea purpurea,czapla purpurowa,A,l P,1,breeding <=100 pairs,Ardea purpurea,Ardea,GCJ8,Ardea purpurea,ACCEPTED,EXACT,False
+218,Ardea cinerea,czapla siwa,A,L,1,breeding >100 pairs,Ardea cinerea,Ardea,GCHS,Ardea cinerea,ACCEPTED,EXACT,False
+219,Caprimulgus europaeus,lelek,A,L,1,breeding >100 pairs,Caprimulgus europaeus,Caprimulgus,QSND,Caprimulgus europaeus,ACCEPTED,EXACT,False
+220,Tachymarptis melba,jerzyk alpejski,A,Z,2,non-breeding,Tachymarptis melba,Tachymarptis,8J7CN,Tachymarptis melba,ACCEPTED,EXACT,False
+221,Apus apus,jerzyk,A,L,1,breeding >100 pairs,Apus apus,Apus,FZD9,Apus apus,ACCEPTED,EXACT,False
+222,Apus pallidus,jerzyk blady,A,Z,2,non-breeding,Apus pallidus,Apus,67QDC,Apus pallidus,ACCEPTED,EXACT,False
+223,Tyto alba,płomykówka,A,L,1,breeding >100 pairs,Tyto alba,Tyto,59ZVQ,Tyto alba,ACCEPTED,EXACT,False
+224,Aegolius funereus,włochatka,A,L,1,breeding >100 pairs,Aegolius funereus,Aegolius,658RG,Aegolius funereus,ACCEPTED,EXACT,False
+225,Athene noctua,pójdźka,A,L,1,breeding >100 pairs,Athene noctua,Athene,687BR,Athene noctua,ACCEPTED,EXACT,False
+226,Surnia ulula,sowa jarzębata,A,Z,2,non-breeding,Surnia ulula,Surnia,53HF9,Surnia ulula,ACCEPTED,EXACT,False
+227,Glaucidium passerinum,sóweczka,A,L,1,breeding >100 pairs,Glaucidium passerinum,Glaucidium,3G64C,Glaucidium passerinum,ACCEPTED,EXACT,False
+228,Otus scops,syczek,A,l Z,1,breeding <=100 pairs,Otus scops,Otus,4B8JH,Otus scops,ACCEPTED,EXACT,False
+229,Asio flammeus,uszatka błotna,A,l P,1,breeding <=100 pairs,Asio flammeus,Asio,5W66M,Asio flammeus,ACCEPTED,EXACT,False
+230,Asio otus,uszatka,A,L,1,breeding >100 pairs,Asio otus,Asio,6866L,Asio otus,ACCEPTED,EXACT,False
+231,Bubo scandiacus,puchacz śnieżny,A,Z,2,non-breeding,Bubo scandiacus,Bubo,NKTJ,Bubo scandiacus,ACCEPTED,EXACT,False
+232,Bubo bubo,puchacz,A,L,1,breeding >100 pairs,Bubo bubo,Bubo,NKSD,Bubo bubo,ACCEPTED,EXACT,False
+233,Strix aluco,puszczyk,A,L,1,breeding >100 pairs,Strix aluco,Strix,532G9,Strix aluco,ACCEPTED,EXACT,False
+234,Strix uralensis,puszczyk uralski,A,L,1,breeding >100 pairs,Strix uralensis,Strix,532KQ,Strix uralensis,ACCEPTED,EXACT,False
+235,Strix nebulosa,puszczyk mszarny,A,l Z,1,breeding <=100 pairs,Strix nebulosa,Strix,6ZWZ2,Strix nebulosa,ACCEPTED,EXACT,False
+236,Pandion haliaetus,rybołów,A,l P,1,breeding <=100 pairs,Pandion haliaetus,Pandion,4CBTY,Pandion haliaetus,ACCEPTED,EXACT,False
+237,Elanus caeruleus,kaniuk,A,Z,2,non-breeding,Elanus caeruleus,Elanus,38YJ7,Elanus caeruleus,ACCEPTED,EXACT,False
+238,Gypaetus barbatus,orłosęp,A,z,3,non-breeding,Gypaetus barbatus,Gypaetus,6KVBQ,Gypaetus barbatus,ACCEPTED,EXACT,False
+239,Neophron percnopterus,ścierwnik,A,Z,2,non-breeding,Neophron percnopterus,Neophron,73W3F,Neophron percnopterus,ACCEPTED,EXACT,False
+240,Pernis apivorus,trzmielojad,A,L,1,breeding >100 pairs,Pernis apivorus,Pernis,4F6YZ,Pernis apivorus,ACCEPTED,EXACT,False
+241,Aegypius monachus,sęp kasztanowaty,A,Z,2,non-breeding,Aegypius monachus,Aegypius,64WLF,Aegypius monachus,ACCEPTED,EXACT,False
+242,Gyps fulvus,sęp płowy,A,Z,2,non-breeding,Gyps fulvus,Gyps,3HXNC,Gyps fulvus,ACCEPTED,EXACT,False
+243,Circaetus gallicus,gadożer,A,l P,1,breeding <=100 pairs,Circaetus gallicus,Circaetus,VFS9,Circaetus gallicus,ACCEPTED,EXACT,False
+244,Clanga clanga,orlik grubodzioby,A,l P,1,breeding <=100 pairs,Clanga clanga,Clanga,CTW5G,Clanga clanga,ACCEPTED,EXACT,False
+245,Clanga pomarina,orlik krzykliwy,A,L,1,breeding >100 pairs,Clanga pomarina,Clanga,CTW5J,Clanga pomarina,ACCEPTED,EXACT,False
+246,Hieraaetus pennatus,orzełek,A,(l) Z,2,non-breeding,Hieraaetus pennatus,Hieraaetus,3LKLR,Hieraaetus pennatus,ACCEPTED,EXACT,False
+247,Aquila nipalensis,orzeł stepowy,A,Z,2,non-breeding,Aquila nipalensis,Aquila,FZLV,Aquila nipalensis,ACCEPTED,EXACT,False
+248,Aquila heliaca,orzeł cesarski,A,Z,2,non-breeding,Aquila heliaca,Aquila,5W2DZ,Aquila heliaca,ACCEPTED,EXACT,False
+249,Aquila chrysaetos,orzeł przedni,A,l P,1,breeding <=100 pairs,Aquila chrysaetos,Aquila,FZLP,Aquila chrysaetos,ACCEPTED,EXACT,False
+250,Aquila fasciata,orzeł południowy,A,z,3,non-breeding,Aquila fasciata,Aquila,FZLR,Aquila fasciata,ACCEPTED,EXACT,False
+251,Tachyspiza brevipes,krogulec krótkonogi,A,z,3,non-breeding,Tachyspiza brevipes,Tachyspiza,CVWGJ,Tachyspiza brevipes,ACCEPTED,EXACT,False
+252,Accipiter nisus,krogulec,A,L,1,breeding >100 pairs,Accipiter nisus,Accipiter,93VP,Accipiter nisus,ACCEPTED,EXACT,False
+253,Astur gentilis,jastrząb,A,L,1,breeding >100 pairs,Astur gentilis,Astur,CVW3C,Astur gentilis,ACCEPTED,EXACT,False
+254,Circus macrourus,błotniak stepowy,A,l P,1,breeding <=100 pairs,Circus macrourus,Circus,VG83,Circus macrourus,ACCEPTED,EXACT,False
+255,Circus cyaneus,błotniak zbożowy,A,l P,1,breeding <=100 pairs,Circus cyaneus,Circus,VG7Z,Circus cyaneus,ACCEPTED,EXACT,False
+256,Circus pygargus,błotniak łąkowy,A,L,1,breeding >100 pairs,Circus pygargus,Circus,VG87,Circus pygargus,ACCEPTED,EXACT,False
+257,Circus aeruginosus,błotniak stawowy,A,L,1,breeding >100 pairs,Circus aeruginosus,Circus,5Z6WQ,Circus aeruginosus,ACCEPTED,EXACT,False
+258,Milvus milvus,kania ruda,A,L,1,breeding >100 pairs,Milvus milvus,Milvus,43DZJ,Milvus milvus,ACCEPTED,EXACT,False
+259,Milvus migrans,kania czarna,A,L,1,breeding >100 pairs,Milvus migrans,Milvus,43DZH,Milvus migrans,ACCEPTED,EXACT,False
+260,Haliaeetus leucoryphus,bielik wschodni,B,(z),3,non-breeding,Haliaeetus leucoryphus,Haliaeetus,3JBJY,Haliaeetus leucoryphus,ACCEPTED,EXACT,False
+261,Haliaeetus albicilla,bielik,A,L,1,breeding >100 pairs,Haliaeetus albicilla,Haliaeetus,3JBJV,Haliaeetus albicilla,ACCEPTED,EXACT,False
+262,Buteo lagopus,myszołów włochaty,A,P,1,non-breeding,Buteo lagopus,Buteo,NYVC,Buteo lagopus,ACCEPTED,EXACT,False
+263,Buteo buteo,myszołów,A,L,1,breeding >100 pairs,Buteo buteo,Buteo,NYV7,Buteo buteo,ACCEPTED,EXACT,False
+264,Buteo rufinus,kurhannik,A,P,1,non-breeding,Buteo rufinus,Buteo,NYVP,Buteo rufinus,ACCEPTED,EXACT,False
+265,Upupa epops,dudek,A,L,1,breeding >100 pairs,Upupa epops,Upupa,7DLHC,Upupa epops,ACCEPTED,EXACT,False
+266,Coracias garrulus,kraska,A,l P,1,breeding <=100 pairs,Coracias garrulus,Coracias,5ZZQS,Coracias garrulus,ACCEPTED,EXACT,False
+267,Merops apiaster,żołna,A,L,1,breeding >100 pairs,Merops apiaster,Merops,3ZW55,Merops apiaster,ACCEPTED,EXACT,False
+268,Alcedo atthis,zimorodek,A,L,1,breeding >100 pairs,Alcedo atthis,Alcedo,667V7,Alcedo atthis,ACCEPTED,EXACT,False
+269,Ceryle rudis,rybaczek srokaty,B,(z),3,non-breeding,Ceryle rudis,Ceryle,T574,Ceryle rudis,ACCEPTED,EXACT,False
+270,Jynx torquilla,krętogłów,A,L,1,breeding >100 pairs,Jynx torquilla,Jynx,3QXQR,Jynx torquilla,ACCEPTED,EXACT,False
+271,Picus canus,dzięcioł zielonosiwy,A,L,1,breeding >100 pairs,Picus canus,Picus,4HR33,Picus canus,ACCEPTED,EXACT,False
+272,Picus viridis,dzięcioł zielony,A,L,1,breeding >100 pairs,Picus viridis,Picus,4HR3F,Picus viridis,ACCEPTED,EXACT,False
+273,Dryocopus martius,dzięcioł czarny,A,L,1,breeding >100 pairs,Dryocopus martius,Dryocopus,37VCZ,Dryocopus martius,ACCEPTED,EXACT,False
+274,Picoides tridactylus,dzięcioł trójpalczasty,A,L,1,breeding >100 pairs,Picoides tridactylus,Picoides,4HQFM,Picoides tridactylus,ACCEPTED,EXACT,False
+275,Dendrocoptes medius,dzięcioł średni,A,L,1,breeding >100 pairs,Dendrocoptes medius,Dendrocoptes,7T2T9,Dendrocoptes medius,ACCEPTED,EXACT,False
+276,Dendrocopos leucotos,dzięcioł białogrzbiety,A,L,1,breeding >100 pairs,Dendrocopos leucotos,Dendrocopos,6CJBL,Dendrocopos leucotos,ACCEPTED,EXACT,False
+277,Dendrocopos major,dzięcioł duży,A,L,1,breeding >100 pairs,Dendrocopos major,Dendrocopos,6CJDB,Dendrocopos major,ACCEPTED,EXACT,False
+278,Dendrocopos syriacus,dzięcioł białoszyi,A,L,1,breeding >100 pairs,Dendrocopos syriacus,Dendrocopos,34PWP,Dendrocopos syriacus,ACCEPTED,EXACT,False
+279,Dryobates minor,dzięciołek,A,L,1,breeding >100 pairs,Dryobates minor,Dryobates,7TCSL,Dryobates minor,ACCEPTED,EXACT,False
+280,Falco naumanni,pustułeczka,A,(l) Z,2,non-breeding,Falco naumanni,Falco,3DTGF,Falco naumanni,ACCEPTED,EXACT,False
+281,Falco tinnunculus,pustułka,A,L,1,breeding >100 pairs,Falco tinnunculus,Falco,3DTGW,Falco tinnunculus,ACCEPTED,EXACT,False
+282,Falco vespertinus,kobczyk,A,(l) P,1,non-breeding,Falco vespertinus,Falco,3DTGX,Falco vespertinus,ACCEPTED,EXACT,False
+283,Falco columbarius,drzemlik,A,P,1,non-breeding,Falco columbarius,Falco,3DTFW,Falco columbarius,ACCEPTED,EXACT,False
+284,Falco eleonorae,sokół skalny,A,z,3,non-breeding,Falco eleonorae,Falco,3DTG5,Falco eleonorae,ACCEPTED,EXACT,False
+285,Falco subbuteo,kobuz,A,L,1,breeding >100 pairs,Falco subbuteo,Falco,6HNPP,Falco subbuteo,ACCEPTED,EXACT,False
+286,Falco peregrinus,sokół wędrowny,A,l P,1,breeding <=100 pairs,Falco peregrinus,Falco,3DTGL,Falco peregrinus,ACCEPTED,EXACT,False
+287,Falco biarmicus,raróg górski,A,z,3,non-breeding,Falco biarmicus,Falco,3DTFS,Falco biarmicus,ACCEPTED,EXACT,False
+288,Falco rusticolus,białozór,A,Z,2,non-breeding,Falco rusticolus,Falco,3DTGR,Falco rusticolus,ACCEPTED,EXACT,False
+289,Falco cherrug,raróg,A,l Z,1,breeding <=100 pairs,Falco cherrug,Falco,6HNQ3,Falco cherrug,ACCEPTED,EXACT,False
+290,Vireo olivaceus,wireonek czerwonooki,A,z,3,non-breeding,Vireo olivaceus,Vireo,5BJL4,Vireo olivaceus,ACCEPTED,EXACT,False
+291,Oriolus oriolus,wilga,A,L,1,breeding >100 pairs,Oriolus oriolus,Oriolus,74VGB,Oriolus oriolus,ACCEPTED,EXACT,False
+292,Lanius excubitor,srokosz,A,L,1,breeding >100 pairs,Lanius excubitor,Lanius,3S7BN,Lanius excubitor,ACCEPTED,EXACT,False
+293,Lanius borealis,srokosz północny,A,z,3,non-breeding,Lanius borealis,Lanius,Q5VGL,Lanius borealis,ACCEPTED,EXACT,False
+294,Lanius minor,dzierzba czarnoczelna,A,l Z,1,breeding <=100 pairs,Lanius minor,Lanius,3S7BY,Lanius minor,ACCEPTED,EXACT,False
+295,Lanius senator,dzierzba rudogłowa,A,(l) Z,2,non-breeding,Lanius senator,Lanius,3S7C6,Lanius senator,ACCEPTED,EXACT,False
+296,Lanius isabellinus,dzierzba pustynna,A,z,3,non-breeding,Lanius isabellinus,Lanius,3S7BT,Lanius isabellinus,ACCEPTED,EXACT,False
+297,Lanius collurio,gąsiorek,A,L,1,breeding >100 pairs,Lanius collurio,Lanius,3S7BJ,Lanius collurio,ACCEPTED,EXACT,False
+298,Lanius phoenicuroides,dzierzba rdzawosterna,A,z,3,non-breeding,Lanius phoenicuroides,Lanius,3S7C4,Lanius phoenicuroides,ACCEPTED,EXACT,False
+299,Pyrrhocorax graculus,wieszczek,A,(l) z,3,non-breeding,Pyrrhocorax graculus,Pyrrhocorax,4QVPW,Pyrrhocorax graculus,ACCEPTED,EXACT,False
+300,Perisoreus infaustus,sójka syberyjska,A,z,3,non-breeding,Perisoreus infaustus,Perisoreus,4F45W,Perisoreus infaustus,ACCEPTED,EXACT,False
+301,Garrulus glandarius,sójka,A,L,1,breeding >100 pairs,Garrulus glandarius,Garrulus,6JYHZ,Garrulus glandarius,ACCEPTED,EXACT,False
+302,Pica pica,sroka,A,L,1,breeding >100 pairs,Pica pica,Pica,4HPXM,Pica pica,ACCEPTED,EXACT,False
+303,Nucifraga caryocatactes,orzechówka,A,L,1,breeding >100 pairs,Nucifraga caryocatactes,Nucifraga,482M4,Nucifraga caryocatactes,ACCEPTED,EXACT,False
+304,Coloeus monedula,kawka,A,L,1,breeding >100 pairs,Coloeus monedula,Coloeus,X733,Coloeus monedula,ACCEPTED,EXACT,False
+305,Corvus frugilegus,gawron,A,L,1,breeding >100 pairs,Corvus frugilegus,Corvus,YNHT,Corvus frugilegus,ACCEPTED,EXACT,False
+306,Corvus corax,kruk,A,L,1,breeding >100 pairs,Corvus corax,Corvus,YNHG,Corvus corax,ACCEPTED,EXACT,False
+307,Corvus corone,wrona,A,L,1,breeding >100 pairs,Corvus corone,Corvus,YNHJ,Corvus corone,ACCEPTED,EXACT,False
+308,Remiz pendulinus,remiz,A,L,1,breeding >100 pairs,Remiz pendulinus,Remiz,4RRFV,Remiz pendulinus,ACCEPTED,EXACT,False
+309,Cyanistes caeruleus,modraszka,A,L,1,breeding >100 pairs,Cyanistes caeruleus,Cyanistes,32NH2,Cyanistes caeruleus,ACCEPTED,EXACT,False
+310,Cyanistes cyanus,sikora lazurowa,A,Z,2,non-breeding,Cyanistes cyanus,Cyanistes,32NH3,Cyanistes cyanus,ACCEPTED,EXACT,False
+311,Parus major,bogatka,A,L,1,breeding >100 pairs,Parus major,Parus,75SVV,Parus major,ACCEPTED,EXACT,False
+312,Periparus ater,sosnówka,A,L,1,breeding >100 pairs,Periparus ater,Periparus,4F2VB,Periparus ater,ACCEPTED,EXACT,False
+313,Lophophanes cristatus,czubatka,A,L,1,breeding >100 pairs,Lophophanes cristatus,Lophophanes,3W3VB,Lophophanes cristatus,ACCEPTED,EXACT,False
+314,Poecile palustris,sikora uboga,A,L,1,breeding >100 pairs,Poecile palustris,Poecile,4KSC9,Poecile palustris,ACCEPTED,EXACT,False
+315,Poecile montanus,czarnogłówka,A,L,1,breeding >100 pairs,Poecile montanus,Poecile,4KSC7,Poecile montanus,ACCEPTED,EXACT,False
+316,Panurus biarmicus,wąsatka,A,L,1,breeding >100 pairs,Panurus biarmicus,Panurus,4CHSV,Panurus biarmicus,ACCEPTED,EXACT,False
+317,Lullula arborea,lerka,A,L,1,breeding >100 pairs,Lullula arborea,Lullula,732CT,Lullula arborea,ACCEPTED,EXACT,False
+318,Alauda leucoptera,skowronek białoskrzydły,A,z,3,non-breeding,Alauda leucoptera,Alauda,L7HMB,Alauda leucoptera,ACCEPTED,EXACT,False
+319,Alauda arvensis,skowronek,A,L,1,breeding >100 pairs,Alauda arvensis,Alauda,BFFT,Alauda arvensis,ACCEPTED,EXACT,False
+320,Galerida cristata,dzierlatka,A,L,1,breeding >100 pairs,Galerida cristata,Galerida,3F4BG,Galerida cristata,ACCEPTED,EXACT,False
+321,Eremophila alpestris,górniczek,A,P,1,non-breeding,Eremophila alpestris,Eremophila,6GFXQ,Eremophila alpestris,ACCEPTED,EXACT,False
+322,Calandrella brachydactyla,skowrończyk krótkopalcowy,A,Z,2,non-breeding,Calandrella brachydactyla,Calandrella,5X6P9,Calandrella brachydactyla,ACCEPTED,EXACT,False
+323,Melanocorypha bimaculata,kalandra dwuplamista,A,z,3,non-breeding,Melanocorypha bimaculata,Melanocorypha,3Z8CV,Melanocorypha bimaculata,ACCEPTED,EXACT,False
+324,Melanocorypha yeltoniensis,kalandra czarna,A,z,3,non-breeding,Melanocorypha yeltoniensis,Melanocorypha,3Z8D2,Melanocorypha yeltoniensis,ACCEPTED,EXACT,False
+325,Melanocorypha calandra,kalandra szara,A,z,3,non-breeding,Melanocorypha calandra,Melanocorypha,3Z8CW,Melanocorypha calandra,ACCEPTED,EXACT,False
+326,Hippolais icterina,zaganiacz,A,L,1,breeding >100 pairs,Hippolais icterina,Hippolais,3M26B,Hippolais icterina,ACCEPTED,EXACT,False
+327,Hippolais polyglotta,zaganiacz szczebiotliwy,A,z,3,non-breeding,Hippolais polyglotta,Hippolais,3M26F,Hippolais polyglotta,ACCEPTED,EXACT,False
+328,Iduna rama,zaganiacz afgański,A,z,3,non-breeding,Iduna rama,Iduna,6N597,Iduna rama,ACCEPTED,EXACT,False
+329,Iduna caligata,zaganiacz mały,A,Z,2,non-breeding,Iduna caligata,Iduna,6MT97,Iduna caligata,ACCEPTED,EXACT,False
+330,Iduna pallida,zaganiacz blady,A,z,3,non-breeding,Iduna pallida,Iduna,6N58V,Iduna pallida,ACCEPTED,EXACT,False
+331,Acrocephalus schoenobaenus,rokitniczka,A,L,1,breeding >100 pairs,Acrocephalus schoenobaenus,Acrocephalus,9L7Y,Acrocephalus schoenobaenus,ACCEPTED,EXACT,False
+332,Acrocephalus paludicola,wodniczka,A,L,1,breeding >100 pairs,Acrocephalus paludicola,Acrocephalus,9L77,Acrocephalus paludicola,ACCEPTED,EXACT,False
+333,Acrocephalus melanopogon,tamaryszka,A,Z,2,non-breeding,Acrocephalus melanopogon,Acrocephalus,9L6S,Acrocephalus melanopogon,ACCEPTED,EXACT,False
+334,Acrocephalus agricola,trzcinniczek kaspijski,A,Z,2,non-breeding,Acrocephalus agricola,Acrocephalus,9L45,Acrocephalus agricola,ACCEPTED,EXACT,False
+335,Acrocephalus dumetorum,zaroślówka,A,l P,1,breeding <=100 pairs,Acrocephalus dumetorum,Acrocephalus,9L5F,Acrocephalus dumetorum,ACCEPTED,EXACT,False
+336,Acrocephalus palustris,łozówka,A,L,1,breeding >100 pairs,Acrocephalus palustris,Acrocephalus,9L78,Acrocephalus palustris,ACCEPTED,EXACT,False
+337,Acrocephalus scirpaceus,trzcinniczek,A,L,1,breeding >100 pairs,Acrocephalus scirpaceus,Acrocephalus,9L82,Acrocephalus scirpaceus,ACCEPTED,EXACT,False
+338,Acrocephalus arundinaceus,trzciniak,A,L,1,breeding >100 pairs,Acrocephalus arundinaceus,Acrocephalus,9L48,Acrocephalus arundinaceus,ACCEPTED,EXACT,False
+339,Helopsaltes certhiola,świerszczak melodyjny,A,z,3,non-breeding,Helopsaltes certhiola,Helopsaltes,PDTFG,Helopsaltes certhiola,ACCEPTED,EXACT,False
+340,Locustella fluviatilis,strumieniówka,A,L,1,breeding >100 pairs,Locustella fluviatilis,Locustella,72LK9,Locustella fluviatilis,ACCEPTED,EXACT,False
+341,Locustella luscinioides,brzęczka,A,L,1,breeding >100 pairs,Locustella luscinioides,Locustella,6QLJV,Locustella luscinioides,ACCEPTED,EXACT,False
+342,Locustella naevia,świerszczak,A,L,1,breeding >100 pairs,Locustella naevia,Locustella,6QLK4,Locustella naevia,ACCEPTED,EXACT,False
+343,Riparia riparia,brzegówka,A,L,1,breeding >100 pairs,Riparia riparia,Riparia,4T4PL,Riparia riparia,ACCEPTED,EXACT,False
+344,Hirundo rustica,dymówka,A,L,1,breeding >100 pairs,Hirundo rustica,Hirundo,3M4S7,Hirundo rustica,ACCEPTED,EXACT,False
+345,Delichon urbicum,oknówka,A,L,1,breeding >100 pairs,Delichon urbicum,Delichon,34GHX,Delichon urbicum,ACCEPTED,EXACT,False
+346,Cecropis rufula,jaskółka śródziemnomorska,A,Z,2,non-breeding,Cecropis rufula,Cecropis,TZL28,Cecropis rufula,ACCEPTED,EXACT,False
+347,Aegithalos caudatus,raniuszek,A,L,1,breeding >100 pairs,Aegithalos caudatus,Aegithalos,64WQQ,Aegithalos caudatus,ACCEPTED,EXACT,False
+348,Cettia cetti,wierzbówka,A,z,3,non-breeding,Cettia cetti,Cettia,T77T,Cettia cetti,ACCEPTED,EXACT,False
+349,Phylloscopus sibilatrix,świstunka leśna,A,L,1,breeding >100 pairs,Phylloscopus sibilatrix,Phylloscopus,6VFN8,Phylloscopus sibillatrix,SYNONYM,EXACT,False
+350,Phylloscopus bonelli,świstunka górska,A,(l) Z,2,non-breeding,Phylloscopus bonelli,Phylloscopus,6VFNW,Phylloscopus bonelli,ACCEPTED,EXACT,False
+351,Phylloscopus inornatus,świstunka żółtawa,A,P,1,non-breeding,Phylloscopus inornatus,Phylloscopus,77FMP,Phylloscopus inornatus,ACCEPTED,EXACT,False
+352,Phylloscopus humei,świstunka ałtajska,A,Z,2,non-breeding,Phylloscopus humei,Phylloscopus,6VFMM,Phylloscopus humei,ACCEPTED,EXACT,False
+353,Phylloscopus proregulus,świstunka złotawa,A,Z,2,non-breeding,Phylloscopus proregulus,Phylloscopus,77FN7,Phylloscopus proregulus,ACCEPTED,EXACT,False
+354,Phylloscopus schwarzi,świstunka grubodzioba,A,Z,2,non-breeding,Phylloscopus schwarzi,Phylloscopus,6VFMW,Phylloscopus schwarzi,ACCEPTED,EXACT,False
+355,Phylloscopus fuscatus,świstunka brunatna,A,Z,2,non-breeding,Phylloscopus fuscatus,Phylloscopus,77FML,Phylloscopus fuscatus,ACCEPTED,EXACT,False
+356,Phylloscopus trochilus,piecuszek,A,L,1,breeding >100 pairs,Phylloscopus trochilus,Phylloscopus,77FNC,Phylloscopus trochilus,ACCEPTED,EXACT,False
+357,Phylloscopus ibericus,świstunka iberyjska,A,l z,1,breeding <=100 pairs,Phylloscopus ibericus,Phylloscopus,77FMM,Phylloscopus ibericus,ACCEPTED,EXACT,False
+358,Phylloscopus collybita,pierwiosnek,A,L,1,breeding >100 pairs,Phylloscopus collybita,Phylloscopus,6VFMH,Phylloscopus collybita,ACCEPTED,EXACT,False
+359,Phylloscopus trochiloides,wójcik,A,l P,1,breeding <=100 pairs,Phylloscopus trochiloides,Phylloscopus,6VFNC,Phylloscopus trochiloides,ACCEPTED,EXACT,False
+360,Phylloscopus borealis,świstunka północna,A,z,3,non-breeding,Phylloscopus borealis,Phylloscopus,77FNW,Phylloscopus borealis,ACCEPTED,EXACT,False
+361,Sylvia borin,gajówka,A,L,1,breeding >100 pairs,Sylvia borin,Sylvia,53N3M,Sylvia borin,ACCEPTED,EXACT,False
+362,Sylvia atricapilla,kapturka,A,L,1,breeding >100 pairs,Sylvia atricapilla,Sylvia,53N3J,Sylvia atricapilla,ACCEPTED,EXACT,False
+363,Curruca nisoria,jarzębatka,A,L,1,breeding >100 pairs,Curruca nisoria,Curruca,DDBLT,Curruca nisoria,ACCEPTED,EXACT,False
+364,Curruca curruca,piegża,A,L,1,breeding >100 pairs,Curruca curruca,Curruca,DDBMF,Curruca curruca,ACCEPTED,EXACT,False
+365,Curruca mystacea,pokrzewka kaspijska,A,z,3,non-breeding,Curruca mystacea,Curruca,DDBNB,Curruca mystacea,ACCEPTED,EXACT,False
+366,Curruca communis,cierniówka,A,L,1,breeding >100 pairs,Curruca communis,Curruca,DDBNS,Curruca communis,ACCEPTED,EXACT,False
+367,Curruca melanocephala,pokrzewka aksamitna,A,z,3,non-breeding,Curruca melanocephala,Curruca,DDBNH,Curruca melanocephala,ACCEPTED,EXACT,False
+368,Curruca iberiae,pokrzewka iberyjska,A,z,3,non-breeding,Curruca iberiae,Curruca,DDBNN,Curruca iberiae,ACCEPTED,EXACT,False
+369,Curruca cantillans,pokrzewka wąsata,A,Z,2,non-breeding,Curruca cantillans,Curruca,DDBNP,Curruca cantillans,ACCEPTED,EXACT,False
+370,Bombycilla garrulus,jemiołuszka,A,P,1,non-breeding,Bombycilla garrulus,Bombycilla,5WNQS,Bombycilla garrulus,ACCEPTED,EXACT,False
+371,Regulus regulus,mysikrólik,A,L,1,breeding >100 pairs,Regulus regulus,Regulus,78SHD,Regulus regulus,ACCEPTED,EXACT,False
+372,Regulus ignicapilla,zniczek,A,L,1,breeding >100 pairs,Regulus ignicapilla,Regulus,4RPW7,Regulus ignicapilla,ACCEPTED,EXACT,False
+373,Tichodroma muraria,pomurnik,A,l,1,breeding <=100 pairs,Tichodroma muraria,Tichodroma,56VKH,Tichodroma muraria,ACCEPTED,EXACT,False
+374,Sitta europaea,kowalik,A,L,1,breeding >100 pairs,Sitta europaea,Sitta,6Z52Z,Sitta europaea,ACCEPTED,EXACT,False
+375,Certhia familiaris,pełzacz leśny,A,L,1,breeding >100 pairs,Certhia familiaris,Certhia,5XN9F,Certhia familiaris,ACCEPTED,EXACT,False
+376,Certhia brachydactyla,pełzacz ogrodowy,A,L,1,breeding >100 pairs,Certhia brachydactyla,Certhia,69N9M,Certhia brachydactyla,ACCEPTED,EXACT,False
+377,Troglodytes troglodytes,strzyżyk,A,L,1,breeding >100 pairs,Troglodytes troglodytes,Troglodytes,598TT,Troglodytes troglodytes,ACCEPTED,EXACT,False
+378,Sturnus unicolor,szpak jednobarwny,A,z,3,non-breeding,Sturnus unicolor,Sturnus,6ZZX8,Sturnus unicolor,ACCEPTED,EXACT,False
+379,Sturnus vulgaris,szpak,A,L,1,breeding >100 pairs,Sturnus vulgaris,Sturnus,5384V,Sturnus vulgaris,ACCEPTED,EXACT,False
+380,Pastor roseus,pasterz,A,Z,2,non-breeding,Pastor roseus,Pastor,4DZCM,Pastor roseus,ACCEPTED,EXACT,False
+381,Cinclus cinclus,pluszcz,A,L,1,breeding >100 pairs,Cinclus cinclus,Cinclus,VDPH,Cinclus cinclus,ACCEPTED,EXACT,False
+382,Zoothera aurea,drozdoń tajgowy,A,Z,2,non-breeding,Zoothera aurea,Zoothera,5D7NC,Zoothera aurea,ACCEPTED,EXACT,False
+383,Geokichla sibirica,drozdaczek ciemny,A,Z,2,non-breeding,Geokichla sibirica,Geokichla,3FPZQ,Geokichla sibirica,ACCEPTED,EXACT,False
+384,Turdus viscivorus,paszkot,A,L,1,breeding >100 pairs,Turdus viscivorus,Turdus,59PNF,Turdus viscivorus,ACCEPTED,EXACT,False
+385,Turdus philomelos,śpiewak,A,L,1,breeding >100 pairs,Turdus philomelos,Turdus,59PMR,Turdus philomelos,ACCEPTED,EXACT,False
+386,Turdus iliacus,droździk,A,L,1,breeding >100 pairs,Turdus iliacus,Turdus,59PLT,Turdus iliacus,ACCEPTED,EXACT,False
+387,Turdus merula,kos,A,L,1,breeding >100 pairs,Turdus merula,Turdus,7CYVX,Turdus merula,ACCEPTED,EXACT,False
+388,Turdus pilaris,kwiczoł,A,L,1,breeding >100 pairs,Turdus pilaris,Turdus,59PMS,Turdus pilaris,ACCEPTED,EXACT,False
+389,Turdus torquatus,drozd obrożny,A,L,1,breeding >100 pairs,Turdus torquatus,Turdus,59PND,Turdus torquatus,ACCEPTED,EXACT,False
+390,Turdus naumanni,drozd rdzawy,A,z,3,non-breeding,Turdus naumanni,Turdus,7CYW9,Turdus naumanni,ACCEPTED,EXACT,False
+391,Turdus eunomus,drozd rdzawoskrzydły,A,z,3,non-breeding,Turdus eunomus,Turdus,59PLD,Turdus eunomus,ACCEPTED,EXACT,False
+392,Turdus ruficollis,drozd rdzawogardły,A,z,3,non-breeding,Turdus ruficollis,Turdus,59PN2,Turdus ruficollis,ACCEPTED,EXACT,False
+393,Turdus atrogularis,drozd czarnogardły,A,Z,2,non-breeding,Turdus atrogularis,Turdus,59PL2,Turdus atrogularis,ACCEPTED,EXACT,False
+394,Turdus obscurus,drozd oliwkowy,A,Z,2,non-breeding,Turdus obscurus,Turdus,59PMJ,Turdus obscurus,ACCEPTED,EXACT,False
+395,Muscicapa striata,muchołówka szara,A,L,1,breeding >100 pairs,Muscicapa striata,Muscicapa,44Q67,Muscicapa striata,ACCEPTED,EXACT,False
+396,Erithacus rubecula,rudzik,A,L,1,breeding >100 pairs,Erithacus rubecula,Erithacus,6H2XM,Erithacus rubecula,ACCEPTED,EXACT,False
+397,Luscinia megarhynchos,słowik rdzawy,A,L,1,breeding >100 pairs,Luscinia megarhynchos,Luscinia,3WFW6,Luscinia megarhynchos,ACCEPTED,EXACT,False
+398,Luscinia luscinia,słowik szary,A,L,1,breeding >100 pairs,Luscinia luscinia,Luscinia,3WFW5,Luscinia luscinia,ACCEPTED,EXACT,False
+399,Luscinia svecica,podróżniczek,A,L,1,breeding >100 pairs,Luscinia svecica,Luscinia,3WFWC,Luscinia svecica,ACCEPTED,EXACT,False
+400,Larvivora sibilans,słowik syberyjski,A,z,3,non-breeding,Larvivora sibilans,Larvivora,Q83G4,Larvivora sibilans,ACCEPTED,EXACT,False
+401,Ficedula parva,muchołówka mała,A,L,1,breeding >100 pairs,Ficedula parva,Ficedula,6HWGB,Ficedula parva,ACCEPTED,EXACT,False
+402,Ficedula albicollis,muchołówka białoszyja,A,L,1,breeding >100 pairs,Ficedula albicollis,Ficedula,6HWH4,Ficedula albicollis,ACCEPTED,EXACT,False
+403,Ficedula hypoleuca,muchołówka żałobna,A,L,1,breeding >100 pairs,Ficedula hypoleuca,Ficedula,6HWGP,Ficedula hypoleuca,ACCEPTED,EXACT,False
+404,Tarsiger cyanurus,modraczek,A,Z,2,non-breeding,Tarsiger cyanurus,Tarsiger,54XYS,Tarsiger cyanurus,ACCEPTED,EXACT,False
+405,Phoenicurus ochruros,kopciuszek,A,L,1,breeding >100 pairs,Phoenicurus ochruros,Phoenicurus,4GKQX,Phoenicurus ochruros,ACCEPTED,EXACT,False
+406,Phoenicurus phoenicurus,pleszka,A,L,1,breeding >100 pairs,Phoenicurus phoenicurus,Phoenicurus,4GKQY,Phoenicurus phoenicurus,ACCEPTED,EXACT,False
+407,Monticola saxatilis,nagórnik,A,(l) Z,2,non-breeding,Monticola saxatilis,Monticola,44B86,Monticola saxatilis,ACCEPTED,EXACT,False
+408,Saxicola rubetra,pokląskwa,A,L,1,breeding >100 pairs,Saxicola rubetra,Saxicola,6XR3F,Saxicola rubetra,ACCEPTED,EXACT,False
+409,Saxicola maurus,kląskawka syberyjska,A,z,3,non-breeding,Saxicola maurus,Saxicola,6XQRF,Saxicola maurus,ACCEPTED,EXACT,False
+410,Saxicola rubicola,kląskawka,A,L,1,breeding >100 pairs,Saxicola rubicola,Saxicola,6Y2RF,Saxicola rubicola,ACCEPTED,EXACT,False
+411,Oenanthe deserti,białorzytka pustynna,A,z,3,non-breeding,Oenanthe deserti,Oenanthe,48X6R,Oenanthe deserti,ACCEPTED,EXACT,False
+412,Oenanthe hispanica,białorzytka rdzawa,A,z,3,non-breeding,Oenanthe hispanica,Oenanthe,48X7W,Oenanthe hispanica,ACCEPTED,EXACT,False
+413,Oenanthe pleschanka,białorzytka pstra,A,z,3,non-breeding,Oenanthe pleschanka,Oenanthe,6SJPR,Oenanthe pleschanka,ACCEPTED,EXACT,False
+414,Oenanthe oenanthe,białorzytka,A,L,1,breeding >100 pairs,Oenanthe oenanthe,Oenanthe,48X9H,Oenanthe oenanthe,ACCEPTED,EXACT,False
+415,Oenanthe isabellina,białorzytka płowa,A,Z,2,non-breeding,Oenanthe isabellina,Oenanthe,48X87,Oenanthe isabellina,ACCEPTED,EXACT,False
+416,Oenanthe leucopyga,białorzytka saharyjska,A,z,3,non-breeding,Oenanthe leucopyga,Oenanthe,48X8K,Oenanthe leucopyga,ACCEPTED,EXACT,False
+417,Prunella collaris,płochacz halny,A,L,1,breeding >100 pairs,Prunella collaris,Prunella,4N8B4,Prunella collaris,ACCEPTED,EXACT,False
+418,Prunella atrogularis,płochacz czarnogardły,A,z,3,non-breeding,Prunella atrogularis,Prunella,77YMF,Prunella atrogularis,ACCEPTED,EXACT,False
+419,Prunella modularis,pokrzywnica,A,L,1,breeding >100 pairs,Prunella modularis,Prunella,4N8CC,Prunella modularis,ACCEPTED,EXACT,False
+420,Prunella montanella,płochacz syberyjski,A,Z,2,non-breeding,Prunella montanella,Prunella,4N8CD,Prunella montanella,ACCEPTED,EXACT,False
+421,Petronia petronia,wróbel skalny,B,(z),3,non-breeding,Petronia petronia,Petronia,6V6D5,Petronia petronia,ACCEPTED,EXACT,False
+422,Montifringilla nivalis,śnieżka,A,z,3,non-breeding,Montifringilla nivalis,Montifringilla,44B99,Montifringilla nivalis,ACCEPTED,EXACT,False
+423,Passer montanus,mazurek,A,L,1,breeding >100 pairs,Passer montanus,Passer,4DXY4,Passer montanus,ACCEPTED,EXACT,False
+424,Passer domesticus,wróbel,A,L,1,breeding >100 pairs,Passer domesticus,Passer,4DXXM,Passer domesticus,ACCEPTED,EXACT,False
+425,Motacilla cinerea,pliszka górska,A,L,1,breeding >100 pairs,Motacilla cinerea,Motacilla,44G9B,Motacilla cinerea,ACCEPTED,EXACT,False
+426,Motacilla flava,pliszka żółta,A,L,1,breeding >100 pairs,Motacilla flava,Motacilla,44G9F,Motacilla flava,ACCEPTED,EXACT,False
+427,Motacilla citreola,pliszka cytrynowa,A,L P,1,breeding >100 pairs,Motacilla citreola,Motacilla,44G9C,Motacilla citreola,ACCEPTED,EXACT,False
+428,Motacilla tschutschensis,pliszka syberyjska,A,z,3,non-breeding,Motacilla tschutschensis,Motacilla,44G9N,Motacilla tschutschensis,ACCEPTED,EXACT,False
+429,Motacilla alba,pliszka siwa,A,L,1,breeding >100 pairs,Motacilla alba,Motacilla,44G99,Motacilla alba,ACCEPTED,EXACT,False
+430,Anthus godlewskii,świergotek stepowy,A,z,3,non-breeding,Anthus godlewskii,Anthus,67KDD,Anthus godlewskii,ACCEPTED,EXACT,False
+431,Anthus campestris,świergotek polny,A,L,1,breeding >100 pairs,Anthus campestris,Anthus,67KDW,Anthus campestris,ACCEPTED,EXACT,False
+432,Anthus richardi,świergotek szponiasty,A,Z,2,non-breeding,Anthus richardi,Anthus,67KF5,Anthus richardi,ACCEPTED,EXACT,False
+433,Anthus trivialis,świergotek drzewny,A,L,1,breeding >100 pairs,Anthus trivialis,Anthus,5VKFM,Anthus trivialis,ACCEPTED,EXACT,False
+434,Anthus hodgsoni,świergotek tajgowy,A,Z,2,non-breeding,Anthus hodgsoni,Anthus,67KDB,Anthus hodgsoni,ACCEPTED,EXACT,False
+435,Anthus cervinus,świergotek rdzawogardły,A,P,1,non-breeding,Anthus cervinus,Anthus,5VKDV,Anthus cervinus,ACCEPTED,EXACT,False
+436,Anthus pratensis,świergotek łąkowy,A,L,1,breeding >100 pairs,Anthus pratensis,Anthus,67KF6,Anthus pratensis,ACCEPTED,EXACT,False
+437,Anthus japonicus,świergotek syberyjski,A,z,3,non-breeding,Anthus japonicus,Anthus,LPXNP,Anthus japonicus,ACCEPTED,EXACT,False
+438,Anthus petrosus,świergotek nadmorski,A,P,1,non-breeding,Anthus petrosus,Anthus,5VKF6,Anthus petrosus,ACCEPTED,EXACT,False
+439,Anthus spinoletta,siwerniak,A,L,1,breeding >100 pairs,Anthus spinoletta,Anthus,5VKDZ,Anthus spinoletta,ACCEPTED,EXACT,False
+440,Fringilla montifringilla,jer,A,P,1,non-breeding,Fringilla montifringilla,Fringilla,6JPSG,Fringilla montifringilla,ACCEPTED,EXACT,False
+441,Fringilla coelebs,zięba,A,L,1,breeding >100 pairs,Fringilla coelebs,Fringilla,6JPSJ,Fringilla coelebs,ACCEPTED,EXACT,False
+442,Coccothraustes coccothraustes,grubodziób,A,L,1,breeding >100 pairs,Coccothraustes coccothraustes,Coccothraustes,WLXJ,Coccothraustes coccothraustes,ACCEPTED,EXACT,False
+443,Carpodacus erythrinus,dziwonia,A,L,1,breeding >100 pairs,Carpodacus erythrinus,Carpodacus,RG9T,Carpodacus erythrinus,ACCEPTED,EXACT,False
+444,Pinicola enucleator,łuskowiec,A,Z,2,non-breeding,Pinicola enucleator,Pinicola,4HYPF,Pinicola enucleator,ACCEPTED,EXACT,False
+445,Pyrrhula pyrrhula,gil,A,L,1,breeding >100 pairs,Pyrrhula pyrrhula,Pyrrhula,4QW2H,Pyrrhula pyrrhula,ACCEPTED,EXACT,False
+446,Bucanetes githagineus,gilak pustynny,A,z,3,non-breeding,Bucanetes githagineus,Bucanetes,NKWJ,Bucanetes githagineus,ACCEPTED,EXACT,False
+447,Chloris chloris,dzwoniec,A,L,1,breeding >100 pairs,Chloris chloris,Chloris,5XWQ6,Chloris chloris,ACCEPTED,EXACT,False
+448,Linaria flavirostris,rzepołuch,A,P,1,non-breeding,Linaria flavirostris,Linaria,6QGKV,Linaria flavirostris,ACCEPTED,EXACT,False
+449,Linaria cannabina,makolągwa,A,L,1,breeding >100 pairs,Linaria cannabina,Linaria,72F75,Linaria cannabina,ACCEPTED,EXACT,False
+450,Acanthis flammea,czeczotka,A,l P,1,breeding <=100 pairs,Acanthis flammea,Acanthis,8TTP,Acanthis flammea,ACCEPTED,EXACT,False
+451,Loxia leucoptera,krzyżodziób modrzewiowy,A,Z,2,non-breeding,Loxia leucoptera,Loxia,3W8WT,Loxia leucoptera,ACCEPTED,EXACT,False
+452,Loxia pytyopsittacus,krzyżodziób sosnowy,A,(l) Z,2,non-breeding,Loxia pytyopsittacus,Loxia,3W8WV,Loxia pytyopsittacus,ACCEPTED,EXACT,False
+453,Loxia curvirostra,krzyżodziób świerkowy,A,L,1,breeding >100 pairs,Loxia curvirostra,Loxia,3W8WP,Loxia curvirostra,ACCEPTED,EXACT,False
+454,Carduelis citrinella,osetnik,A,z,3,non-breeding,Carduelis citrinella,Carduelis,R6J9,Carduelis citrinella,ACCEPTED,EXACT,False
+455,Carduelis carduelis,szczygieł,A,L,1,breeding >100 pairs,Carduelis carduelis,Carduelis,R6J7,Carduelis carduelis,ACCEPTED,EXACT,False
+456,Serinus serinus,kulczyk,A,L,1,breeding >100 pairs,Serinus serinus,Serinus,4WV7R,Serinus serinus,ACCEPTED,EXACT,False
+457,Spinus spinus,czyż,A,L,1,breeding >100 pairs,Spinus spinus,Spinus,4Z65Y,Spinus spinus,ACCEPTED,EXACT,False
+458,Plectrophenax nivalis,śnieguła,A,P,1,non-breeding,Plectrophenax nivalis,Plectrophenax,77QJ8,Plectrophenax nivalis,ACCEPTED,EXACT,False
+459,Calcarius lapponicus,poświerka,A,P,1,non-breeding,Calcarius lapponicus,Calcarius,PGVX,Calcarius lapponicus,ACCEPTED,EXACT,False
+460,Emberiza schoeniclus,potrzos,A,L,1,breeding >100 pairs,Emberiza schoeniclus,Emberiza,39FTN,Emberiza schoeniclus,ACCEPTED,EXACT,False
+461,Emberiza chrysophrys,trznadel złotobrewy,A,z,3,non-breeding,Emberiza chrysophrys,Emberiza,39FST,Emberiza chrysophrys,ACCEPTED,EXACT,False
+462,Emberiza aureola,trznadel złotawy,A,z,3,non-breeding,Emberiza aureola,Emberiza,39FSL,Emberiza aureola,ACCEPTED,EXACT,False
+463,Emberiza pusilla,trznadelek,A,Z,2,non-breeding,Emberiza pusilla,Emberiza,39FTJ,Emberiza pusilla,ACCEPTED,EXACT,False
+464,Emberiza rustica,trznadel czubaty,A,Z,2,non-breeding,Emberiza rustica,Emberiza,39FTK,Emberiza rustica,ACCEPTED,EXACT,False
+465,Emberiza spodocephala,trznadel szarogłowy,A,z,3,non-breeding,Emberiza spodocephala,Emberiza,39FTR,Emberiza spodocephala,ACCEPTED,EXACT,False
+466,Emberiza melanocephala,trznadel czarnogłowy,A,Z,2,non-breeding,Emberiza melanocephala,Emberiza,6F7GC,Emberiza melanocephala,ACCEPTED,EXACT,False
+467,Emberiza bruniceps,trznadel rudogłowy,A,z,3,non-breeding,Emberiza bruniceps,Emberiza,39FSM,Emberiza bruniceps,ACCEPTED,EXACT,False
+468,Emberiza calandra,potrzeszcz,A,L,1,breeding >100 pairs,Emberiza calandra,Emberiza,39FSR,Emberiza calandra,ACCEPTED,EXACT,False
+469,Emberiza cia,głuszek,A,z,3,non-breeding,Emberiza cia,Emberiza,9G559,Emberiza cia,ACCEPTED,EXACT,False
+470,Emberiza hortulana,ortolan,A,L,1,breeding >100 pairs,Emberiza hortulana,Emberiza,39FT7,Emberiza hortulana,ACCEPTED,EXACT,False
+471,Emberiza cirlus,cierlik,A,z,3,non-breeding,Emberiza cirlus,Emberiza,9G55B,Emberiza cirlus,ACCEPTED,EXACT,False
+472,Emberiza leucocephalos,trznadel białogłowy,A,(l) z,3,non-breeding,Emberiza leucocephalos,Emberiza,39FTD,Emberiza leucocephalos,ACCEPTED,EXACT,False
+473,Emberiza citrinella,trznadel,A,L,1,breeding >100 pairs,Emberiza citrinella,Emberiza,39FSZ,Emberiza citrinella,ACCEPTED,EXACT,False
+474,Junco hyemalis,junko,A,z,3,non-breeding,Junco hyemalis,Junco,6NFHF,Junco hyemalis,ACCEPTED,EXACT,False
+475,Passerculus sandwichensis,bagiennik żółtobrewy,A,z,3,non-breeding,Passerculus sandwichensis,Passerculus,4DXYF,Passerculus sandwichensis,ACCEPTED,EXACT,False

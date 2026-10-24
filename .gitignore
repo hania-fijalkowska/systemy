@@ -1,0 +1,27 @@
+# Downloaded images
+images/
+
+# zip
+*.zip
+
+# Auxiliary data files
+selection.csv
+attribution.csv
+dataset_metadata.csv
+download_failed.csv
+pilot_records.csv
+splits.csv
+*_cache.json
+
+# PyCharm settings
+.idea/
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Sensitive files
+.env
+.env.*
