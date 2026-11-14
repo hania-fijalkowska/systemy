@@ -1,13 +1,21 @@
 """
-Step 4: split the photos into training, validation and test sets.
+STEP 4: SPLIT THE PHOTOS INTO TRAINING, VALIDATION AND TEST SETS
 
-Usage:
+Usage (run from the folder dataset/):
     python make_splits.py
-    python make_splits.py --ratios 0.7 0.15 0.15 --seed 42
-    python make_splits.py --exclude "Anarhynchus atrifrons"
 
-Input:  dataset_metadata.csv (output of build_dataset.py download)
-Output: splits.csv   one row per photo, column "split" is train / val / test
+Options (the values below are the defaults, so they do not need to be given):
+    --ratios 0.7 0.15 0.15            sizes of train / val / test
+    --seed 42                         seed of the random order of equally large observers
+    --exclude "Anarhynchus atrifrons" species left out of the split
+
+Input:
+    dataset_metadata.csv
+        output of build_dataset.py download
+
+Output:
+    splits.csv
+        one row per photo, column "split" is train / val / test
 
 The split is done separately for every species. All photos of one observer
 within a species go to the same set, so the model is never tested on photos

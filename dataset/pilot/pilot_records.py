@@ -1,14 +1,17 @@
 """
-Step 3 (pilot): list photo records for a few species. NO images are downloaded.
+STEP 3 (PILOT): LIST PHOTO RECORDS FOR A FEW SPECIES. NO IMAGES ARE DOWNLOADED.
 
 Usage:
     python pilot_records.py                         # default pilot species
     python pilot_records.py --per-species 100       # fewer records per species
     python pilot_records.py --species "Cygnus olor" "Botaurus minutus"
 
-Input:  photo_counts.csv (output of count_photos.py)
-Output: pilot_records.csv   one row per photo, with observer, licence of the
-                            photo itself, country, date and the file URL
+Input:
+    photo_counts.csv
+        output of count_photos.py
+Output:
+    pilot_records.csv
+        one row per photo, with observer, licence of the photo itself, country, date and the file URL
 
 Records are taken from random pages of the GBIF result list (fixed seed), so
 that a species is not represented only by the first observers in the list.

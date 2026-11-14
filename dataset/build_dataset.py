@@ -1,28 +1,42 @@
 """
-Step 3: select photos and download them.
+STEP 3: SELECT PHOTOS (3a) AND DOWNLOAD THEM (3b)
 
-Two stages:
-
-    python build_dataset.py select                       # choose photos, no download
-    python build_dataset.py select --species "Cygnus olor" "Botaurus minutus"
-    python build_dataset.py download                     # download the selected photos
+Usage (run from the folder dataset/):
+    python build_dataset.py select                                               # 3a: select photos, no download
+    python build_dataset.py select --species "Cygnus olor" "Botaurus minutus"    # only these species (quick test)
+    python build_dataset.py download                                             # 3b: download photos
 
 Needs: pip install pillow requests pandas
-download needs the environment variable OBSERVER_SALT (secret text used for pseudonymising observers).
 
-select    reads photo_counts.csv, writes selection.csv
-          - one photo per observation (the first photo with an allowed licence)
-          - licences allowed: CC0, CC BY, CC BY-NC (checked on the photo itself)
-          - at most --max-per-observer photos per observer within a species
-          - European photos are taken first, then the rest of the world
-          - up to --per-species photos per species
-download  reads selection.csv, writes images/<species>/<observation>_<photo>.jpg,
-          dataset_metadata.csv (observer pseudonymised) and attribution.csv
-          (author names and licences, needed to credit the photos)
+download needs the environment variable OBSERVER_SALT (secret text used for pseudonymising observers).
+PowerShell: $env:OBSERVER_SALT = "your secret text"   (use the same text every time)
+
+3a select:
+    Input:
+        photo_counts.csv
+    Output:
+        selection.csv
+    Rules:
+        - one photo per observation (the first photo with an allowed licence)
+        - licences allowed: CC0, CC BY, CC BY-NC (checked on the photo itself)
+        - at most --max-per-observer photos (default 10) per observer within a species
+        - European photos are taken first, then the rest of the world
+        - up to --per-species photos (default 300) per species
+        - random result pages (seed 42)
+
+3b download:
+    Input:
+        selection.csv
+    Output:
+        images/<species>/<observation>_<photo>.jpg      (longest side max 512px by default, override with --max-side;
+                                                         JPEG quality 90)
+        dataset_metadata.csv   (observers pseudonymised, no author names)
+        attribution.csv        (author names and licences, needed to credit the photos; do not publish)
+        download_failed.csv    (only if some photos could not be downloaded)
 
 Both stages can be interrupted and started again; finished work is kept.
 GBIF does not allow paging beyond ~100 000 records, so for very common species
-the sample comes from the first 100 000 records of the result list.
+the random result pages are taken from the first 100 000 records of the result list.
 """
 import argparse
 import hashlib

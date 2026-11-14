@@ -1,7 +1,7 @@
 """
 STEP 1: PREPARE THE TABLE OF BIRD SPECIES RECORDED IN POLAND
 
-Usage:
+Usage (run from the folder dataset/):
     python prepare_species.py species.txt            # parsing + statistics (offline)
     python prepare_species.py species.txt --col      # + Catalogue of Life identifiers
 
@@ -12,6 +12,7 @@ Input:
 
 Output:
     species.csv
+    col_cache.json
 
 With --col, each species gets a Catalogue of Life (COL) identifier, found with
 the GBIF species/match v2 API. COL identifiers are used for the photo search,

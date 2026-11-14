@@ -1,16 +1,17 @@
 """
-STEP 2: COUNT AVAILABLE PHOTOS PER SPECIES (iNaturalist RESEARCH-GRADE VIA GBIF).
+STEP 2: COUNT AVAILABLE PHOTOS PER SPECIES (iNaturalist RESEARCH-GRADE VIA GBIF)
 
-Usage:
+Usage (run from the folder dataset/):
     python count_photos.py                  # all species in species.csv
     python count_photos.py --limit 5        # quick test on the first 5 species
 
 Input:
     species.csv:
-        output of analyze_species.py --gbif, needs col_key
+        output of prepare_species.py species.txt --col, needs the column col_key
 
 Output:
     photo_counts.csv
+    photo_cache.json
 
 Counts are numbers of OBSERVATIONS with at least one still image, so the number
 of images is equal or higher. Three counts are collected per species:

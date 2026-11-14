@@ -10,8 +10,13 @@ attribution.csv
 dataset_metadata.csv
 download_failed.csv
 pilot_records.csv
-splits.csv
 *_cache.json
+
+# Training outputs
+runs/
+*.pt
+*.pth
+slurm-*.out
 
 # PyCharm settings
 .idea/
