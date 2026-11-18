@@ -1,0 +1,10 @@
+﻿
+=== ..\vit_finetuning\runs\vit_B_384\predictions_test.csv ===
+photos: 21063   species: 473
+top-1: 81.1%   top-5: 93.4%   macro-F1: 0.811
+  tier 1: top-1 80.5%   top-5 93.1%   macro-F1 0.803   (photos 13157, species 293)
+  tier 2: top-1 81.8%   top-5 93.4%   macro-F1 0.824   (photos 4289, species 96)
+  tier 3: top-1 82.6%   top-5 94.5%   macro-F1 0.825   (photos 3617, species 84)
+  Poland (n=227, 132 species):
+    top-1 76.2%  (95% CI 70.3%-81.3%)
+    top-5 90.7%  (95% CI 86.3%-93.9%)

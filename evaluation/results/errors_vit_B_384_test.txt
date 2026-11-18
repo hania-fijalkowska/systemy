@@ -1,0 +1,42 @@
+﻿Photos: 21063   top-1 accuracy: 81.1%
+
+=== MOST FREQUENT CONFUSIONS (true species -> model's answer) ===
+true                      pred_top1             
+Anser fabalis             Anser serrirostris        19
+Anser serrirostris        Anser fabalis             16
+Iduna rama                Iduna pallida             12
+Pluvialis fulva           Pluvialis dominica        10
+Stercorarius parasiticus  Stercorarius pomarinus    10
+Melanitta fusca           Melanitta stejnegeri      10
+Lanius borealis           Lanius excubitor          10
+Cygnus cygnus             Cygnus columbianus         9
+Larus hyperboreus         Larus glaucoides           9
+Glareola pratincola       Glareola nordmanni         8
+Apus pallidus             Apus apus                  8
+Anser albifrons           Anser erythropus           8
+Aythya marila             Aythya affinis             8
+Larus michahellis         Larus cachinnans           8
+Saxicola maurus           Saxicola rubicola          8
+
+=== SPECIES WITH THE LOWEST TOP-1 ACCURACY ===
+                          accuracy  photos
+true                                      
+Anser fabalis             0.444444      45
+Anser serrirostris        0.444444      45
+Calonectris diomedea      0.466667      45
+Larus michahellis         0.466667      45
+Larus canus               0.488889      45
+Ichthyaetus ichthyaetus   0.488889      45
+Melanitta nigra           0.488889      45
+Aythya marila             0.488889      45
+Iduna rama                0.552632      38
+Buteo buteo               0.555556      45
+Falco peregrinus          0.555556      45
+Melanitta fusca           0.577778      45
+Larus argentatus          0.577778      45
+Stercorarius parasiticus  0.577778      45
+Falco naumanni            0.577778      45
+
+Species with accuracy 0%: 0   above 90%: 102   of 473
+
+(no dataset_metadata.csv: skipping accuracy by year)
