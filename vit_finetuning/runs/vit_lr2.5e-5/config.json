@@ -1,0 +1,44 @@
+{
+  "splits": "splits.csv",
+  "image_root": ".",
+  "output_dir": "runs/vit_lr2.5e-5",
+  "model": "vit_base_patch16_224.augreg_in21k_ft_in1k",
+  "no_pretrained": false,
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 2.5e-05,
+  "head_lr_mult": 10.0,
+  "weight_decay": 0.05,
+  "label_smoothing": 0.1,
+  "warmup_epochs": 1.0,
+  "augment": "basic",
+  "patience": 5,
+  "workers": 8,
+  "limit_train": null,
+  "limit_val": null,
+  "resume": false,
+  "final_test": false,
+  "device": "cuda",
+  "seed": 42,
+  "classes": 473,
+  "data_config": {
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "interpolation": "bicubic",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "crop_pct": 0.9,
+    "crop_mode": "center"
+  }
+}

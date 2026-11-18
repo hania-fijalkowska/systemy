@@ -13,7 +13,12 @@ pilot_records.csv
 *_cache.json
 
 # Training outputs
-runs/
+vit_finetuning/runs/*/*
+!vit_finetuning/runs/*/history.csv
+!vit_finetuning/runs/*/config.json
+!vit_finetuning/runs/vit_B_384/predictions_*.csv
+!vit_finetuning/runs/vit_b16/predictions_val.csv
+vit_finetuning/logs/
 *.pt
 *.pth
 slurm-*.out
