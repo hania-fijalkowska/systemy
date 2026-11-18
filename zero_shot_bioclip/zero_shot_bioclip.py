@@ -1,5 +1,5 @@
 """
-STEP 5: ZERO-SHOT BASELINE WITH BioCLIP
+ZERO-SHOT BASELINE WITH BioCLIP
 
 The model gets only the species names and decides which name fits a photo best.
 
