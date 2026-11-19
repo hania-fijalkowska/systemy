@@ -12,6 +12,7 @@ After training, evaluate the best model once on the test set (do this only once 
 
 Usage (BioCLIP, same protocol; the classifier starts from the zero-shot text vectors):
     python train_classifier.py --model bioclip --output-dir runs/bioclip_b16
+    (higher resolution: add --image-size 384; use the same value again with --final-test)
 
 Needs: torch, torchvision, timm, pandas, pillow (and open_clip_torch for BioCLIP)
 
@@ -151,11 +152,15 @@ if torch is not None:
             return self.head
 
 
-def build_bioclip(class_names: list, template: str, pretrained: bool):
-    """BioCLIP image encoder + classifier initialised from the text vectors of the species names."""
+def build_bioclip(class_names: list, template: str, pretrained: bool, image_size=None):
+    """BioCLIP image encoder + classifier initialised from the text vectors of the species names.
+
+    image_size: input resolution. BioCLIP was trained at 224 px; a larger value makes open_clip
+    interpolate the position embeddings of the pretrained weights to the new grid of patches.
+    """
     import open_clip
     source = BIOCLIP_ID if pretrained else "ViT-B-16"        # random weights only for a quick check
-    clip, _, _ = open_clip.create_model_and_transforms(source)
+    clip, _, _ = open_clip.create_model_and_transforms(source, force_image_size=image_size)
     tokenizer = open_clip.get_tokenizer(source)
     clip.eval()
     with torch.no_grad():
@@ -164,7 +169,7 @@ def build_bioclip(class_names: list, template: str, pretrained: bool):
         text = nn.functional.normalize(text.float(), dim=-1)
     model = ImageEncoderClassifier(clip.visual, text)
     cfg = getattr(clip.visual, "preprocess_cfg", None) or {}
-    size = cfg.get("size", 224)
+    size = image_size or cfg.get("size", 224)
     size = size[-1] if isinstance(size, (tuple, list)) else size
     config = {"input_size": (3, size, size),
               "mean": tuple(cfg.get("mean", open_clip.OPENAI_DATASET_MEAN)),
@@ -173,9 +178,13 @@ def build_bioclip(class_names: list, template: str, pretrained: bool):
     return model, config
 
 
-def build_model(name: str, class_names: list, pretrained: bool, template: str = DEFAULT_TEMPLATE):
+def build_model(name: str, class_names: list, pretrained: bool, template: str = DEFAULT_TEMPLATE,
+                image_size=None):
     if name == BIOCLIP:
-        return build_bioclip(class_names, template, pretrained)
+        return build_bioclip(class_names, template, pretrained, image_size)
+    if image_size:
+        raise SystemExit("--image-size works with BioCLIP only; for timm models the resolution "
+                         "is part of the model name (e.g. vit_base_patch16_384...).")
     import timm
     model = timm.create_model(name, pretrained=pretrained, num_classes=len(class_names))
     config = timm.data.resolve_data_config({}, model=model)
@@ -256,6 +265,9 @@ def main() -> None:
                         help=f'timm model name with the weights tag, or "{BIOCLIP}" for BioCLIP (open_clip)')
     parser.add_argument("--template", default=DEFAULT_TEMPLATE,
                         help="BioCLIP only: text template that initialises the classifier from the species names")
+    parser.add_argument("--image-size", type=int, default=None,
+                        help="BioCLIP only: input resolution in pixels (default 224, as in pretraining). "
+                             "Pass it again together with --final-test")
     parser.add_argument("--no-pretrained", action="store_true", help="random weights (only for a quick check)")
     parser.add_argument("--epochs", type=int, default=15)
     parser.add_argument("--batch-size", type=int, default=128)
@@ -291,7 +303,8 @@ def main() -> None:
             raise SystemExit(f"{len(missing)} photos not found, e.g. {missing[:3]}. Check --image-root.")
     print(f"Device: {device}   classes: {len(class_names)}   train: {len(train_df)}   val: {len(val_df)}", flush=True)
 
-    model, data_config = build_model(args.model, class_names, not args.no_pretrained, args.template)
+    model, data_config = build_model(args.model, class_names, not args.no_pretrained, args.template,
+                                     args.image_size)
     model.to(device)
     train_transform, eval_transform = build_transforms(data_config, args.augment)
     train_loader = make_loader(train_df, train_transform, args.batch_size, args.workers, shuffle=True)

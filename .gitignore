@@ -20,13 +20,16 @@ finetuning/runs/*/*
 !finetuning/runs/vit_b16/predictions_val.csv
 !finetuning/runs/bioclip_lr2.5e-5/predictions_*.csv
 !finetuning/runs/bioclip_b16/predictions_val.csv
-finetuning/logs/
+!finetuning/runs/bioclip_384_lr2.5e-5/predictions_*.csv
 *.pt
 *.pth
 slurm-*.out
 
 # PyCharm settings
 .idea/
+
+# Jupyter
+.ipynb_checkpoints/
 
 # Python cache and virtual environments
 __pycache__/
