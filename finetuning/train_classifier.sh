@@ -3,7 +3,7 @@
 #SBATCH -c 8
 #SBATCH --mem=48gb
 #SBATCH --time=0-04:00:00
-#SBATCH --job-name=vit_b16
+#SBATCH --job-name=train_classifier
 #SBATCH -p lem-gpu
 #SBATCH --gres=gpu:hopper:1
 #SBATCH --output=%x-%j.out

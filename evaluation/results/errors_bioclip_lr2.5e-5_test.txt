@@ -1,0 +1,42 @@
+Photos: 21063   top-1 accuracy: 76.2%
+
+=== MOST FREQUENT CONFUSIONS (true species -> model's answer) ===
+true                   pred_top1           
+Anser serrirostris     Anser fabalis           18
+Anser fabalis          Anser serrirostris      14
+Apus pallidus          Apus apus               12
+Loxia pytyopsittacus   Loxia curvirostra       11
+Melanitta nigra        Melanitta americana     11
+Falco tinnunculus      Falco naumanni          10
+Corvus corone          Corvus frugilegus       10
+Larus michahellis      Larus argentatus        10
+Glareola pratincola    Glareola nordmanni      10
+Sturnus vulgaris       Sturnus unicolor        10
+Melanitta stejnegeri   Melanitta fusca         10
+Anthus richardi        Anthus godlewskii        9
+Hydrobates leucorhous  Hydrobates pelagicus     9
+Lyrurus tetrix         Tetrastes bonasia        9
+Tringa flavipes        Tringa melanoleuca       9
+
+=== SPECIES WITH THE LOWEST TOP-1 ACCURACY ===
+                         accuracy  photos
+true                                     
+Anser serrirostris       0.377778      45
+Melanitta nigra          0.400000      45
+Larus smithsonianus      0.422222      45
+Lyrurus tetrix           0.444444      45
+Calidris alpina          0.444444      45
+Calonectris diomedea     0.444444      45
+Ichthyaetus ichthyaetus  0.444444      45
+Larus michahellis        0.444444      45
+Aythya marila            0.466667      45
+Clanga pomarina          0.466667      45
+Milvus migrans           0.466667      45
+Astur gentilis           0.466667      45
+Anser fabalis            0.466667      45
+Morus bassanus           0.466667      45
+Phylloscopus trochilus   0.488889      45
+
+Species with accuracy 0%: 0   above 90%: 45   of 473
+
+(no dataset_metadata.csv: skipping accuracy by year)

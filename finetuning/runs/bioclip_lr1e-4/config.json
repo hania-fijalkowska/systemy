@@ -1,0 +1,42 @@
+{
+  "splits": "splits.csv",
+  "image_root": ".",
+  "output_dir": "runs/bioclip_lr1e-4",
+  "model": "bioclip",
+  "template": "a photo of {name}.",
+  "no_pretrained": false,
+  "epochs": 15,
+  "batch_size": 128,
+  "lr": 0.0001,
+  "head_lr_mult": 10.0,
+  "weight_decay": 0.05,
+  "label_smoothing": 0.1,
+  "warmup_epochs": 1.0,
+  "augment": "basic",
+  "patience": 5,
+  "workers": 8,
+  "limit_train": null,
+  "limit_val": null,
+  "resume": false,
+  "final_test": false,
+  "device": "cuda",
+  "seed": 42,
+  "classes": 473,
+  "data_config": {
+    "input_size": [
+      3,
+      224,
+      224
+    ],
+    "mean": [
+      0.48145466,
+      0.4578275,
+      0.40821073
+    ],
+    "std": [
+      0.26862954,
+      0.26130258,
+      0.27577711
+    ]
+  }
+}

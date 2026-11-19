@@ -1,5 +1,5 @@
 """
-FINE-TUNE AN IMAGE CLASSIFIER ViT-B/16 (PRETRAINED ON ImageNet)
+Fine-tune an image classifier (ViT-B/16 pretrained on ImageNet) on the bird photos.
 
 Usage (quick check, a few minutes, also works without a GPU):
     python train_classifier.py --limit-train 512 --limit-val 256 --epochs 1 --batch-size 16 --workers 2 --output-dir runs/check
@@ -10,7 +10,10 @@ Usage (real run on the cluster):
 After training, evaluate the best model once on the test set (do this only once per final model):
     python train_classifier.py --output-dir runs/vit_b16 --final-test --epochs 0
 
-Needs: torch, torchvision, timm, pandas, pillow
+Usage (BioCLIP, same protocol; the classifier starts from the zero-shot text vectors):
+    python train_classifier.py --model bioclip --output-dir runs/bioclip_b16
+
+Needs: torch, torchvision, timm, pandas, pillow (and open_clip_torch for BioCLIP)
 
 Input:  splits.csv (output of make_splits.py) and the photos (--image-root)
 Output (in --output-dir):
@@ -46,6 +49,9 @@ except ImportError:      # the data and metric code below works without torch
     torch = None
 
 MODEL_NAME = "vit_base_patch16_224.augreg_in21k_ft_in1k"
+BIOCLIP = "bioclip"                       # value of --model that selects BioCLIP (open_clip)
+BIOCLIP_ID = "hf-hub:imageomics/bioclip"
+DEFAULT_TEMPLATE = "a photo of {name}."   # the template chosen on the validation set (step 5)
 
 
 # ===================================================================== data
@@ -120,9 +126,58 @@ if torch is not None:
                 return self.transform(image.convert("RGB")), self.labels[i]
 
 
-def build_model(name: str, num_classes: int, pretrained: bool):
+if torch is not None:
+    class ImageEncoderClassifier(nn.Module):
+        """Image encoder of a CLIP-type model followed by a linear classifier.
+
+        The features are normalised to length 1, exactly as in zero-shot CLIP, so a classifier
+        whose weights are the (scaled) text vectors of the species names gives the zero-shot
+        predictions. Training then starts from the zero-shot model and adjusts all weights.
+        """
+
+        def __init__(self, encoder: "nn.Module", text_vectors: "torch.Tensor", scale: float = 100.0):
+            super().__init__()
+            self.encoder = encoder
+            self.head = nn.Linear(text_vectors.shape[1], text_vectors.shape[0])
+            with torch.no_grad():
+                self.head.weight.copy_(text_vectors * scale)
+                self.head.bias.zero_()
+
+        def forward(self, images):
+            features = self.encoder(images)
+            return self.head(nn.functional.normalize(features, dim=-1))
+
+        def get_classifier(self):
+            return self.head
+
+
+def build_bioclip(class_names: list, template: str, pretrained: bool):
+    """BioCLIP image encoder + classifier initialised from the text vectors of the species names."""
+    import open_clip
+    source = BIOCLIP_ID if pretrained else "ViT-B-16"        # random weights only for a quick check
+    clip, _, _ = open_clip.create_model_and_transforms(source)
+    tokenizer = open_clip.get_tokenizer(source)
+    clip.eval()
+    with torch.no_grad():
+        prompts = [template.format(name=n) for n in class_names]
+        text = clip.encode_text(tokenizer(prompts))
+        text = nn.functional.normalize(text.float(), dim=-1)
+    model = ImageEncoderClassifier(clip.visual, text)
+    cfg = getattr(clip.visual, "preprocess_cfg", None) or {}
+    size = cfg.get("size", 224)
+    size = size[-1] if isinstance(size, (tuple, list)) else size
+    config = {"input_size": (3, size, size),
+              "mean": tuple(cfg.get("mean", open_clip.OPENAI_DATASET_MEAN)),
+              "std": tuple(cfg.get("std", open_clip.OPENAI_DATASET_STD))}
+    del clip                                                  # the text encoder is not needed any more
+    return model, config
+
+
+def build_model(name: str, class_names: list, pretrained: bool, template: str = DEFAULT_TEMPLATE):
+    if name == BIOCLIP:
+        return build_bioclip(class_names, template, pretrained)
     import timm
-    model = timm.create_model(name, pretrained=pretrained, num_classes=num_classes)
+    model = timm.create_model(name, pretrained=pretrained, num_classes=len(class_names))
     config = timm.data.resolve_data_config({}, model=model)
     return model, config
 
@@ -197,7 +252,10 @@ def main() -> None:
     parser.add_argument("--splits", default="splits.csv")
     parser.add_argument("--image-root", default=".", help="folder that contains images/")
     parser.add_argument("--output-dir", default="runs/vit_b16")
-    parser.add_argument("--model", default=MODEL_NAME, help="timm model name with the weights tag")
+    parser.add_argument("--model", default=MODEL_NAME,
+                        help=f'timm model name with the weights tag, or "{BIOCLIP}" for BioCLIP (open_clip)')
+    parser.add_argument("--template", default=DEFAULT_TEMPLATE,
+                        help="BioCLIP only: text template that initialises the classifier from the species names")
     parser.add_argument("--no-pretrained", action="store_true", help="random weights (only for a quick check)")
     parser.add_argument("--epochs", type=int, default=15)
     parser.add_argument("--batch-size", type=int, default=128)
@@ -233,7 +291,7 @@ def main() -> None:
             raise SystemExit(f"{len(missing)} photos not found, e.g. {missing[:3]}. Check --image-root.")
     print(f"Device: {device}   classes: {len(class_names)}   train: {len(train_df)}   val: {len(val_df)}", flush=True)
 
-    model, data_config = build_model(args.model, len(class_names), not args.no_pretrained)
+    model, data_config = build_model(args.model, class_names, not args.no_pretrained, args.template)
     model.to(device)
     train_transform, eval_transform = build_transforms(data_config, args.augment)
     train_loader = make_loader(train_df, train_transform, args.batch_size, args.workers, shuffle=True)
