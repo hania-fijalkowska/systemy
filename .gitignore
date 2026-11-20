@@ -13,14 +13,20 @@ pilot_records.csv
 *_cache.json
 
 # Training outputs
-finetuning/runs/*/*
-!finetuning/runs/*/history.csv
-!finetuning/runs/*/config.json
-!finetuning/runs/vit_B_384/predictions_*.csv
-!finetuning/runs/vit_b16/predictions_val.csv
-!finetuning/runs/bioclip_lr2.5e-5/predictions_*.csv
-!finetuning/runs/bioclip_b16/predictions_val.csv
-!finetuning/runs/bioclip_384_lr2.5e-5/predictions_*.csv
+finetuning/runs/*/*/*
+
+!finetuning/runs/*/*/history.csv
+!finetuning/runs/*/*/config.json
+
+!finetuning/runs/vit/vit_B_384/predictions_*.csv
+!finetuning/runs/vit/vit_b16/predictions_val.csv
+
+!finetuning/runs/bioclip/bioclip_lr2.5e-5/predictions_*.csv
+!finetuning/runs/bioclip/bioclip_b16/predictions_val.csv
+!finetuning/runs/bioclip/bioclip_384_lr2.5e-5/predictions_*.csv
+
+!finetuning/runs/bioclip2/bioclip2_336_lr5e-6/predictions_*.csv
+
 *.pt
 *.pth
 slurm-*.out

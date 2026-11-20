@@ -1,5 +1,5 @@
 """
-ZERO-SHOT BASELINE WITH BioCLIP
+ZERO-SHOT BASELINE WITH BioCLIP / BioCLIP 2
 
 The model gets only the species names and decides which name fits a photo best.
 
@@ -16,8 +16,15 @@ Usage (run from the folder zero_shot_bioclip/; the dataset is in ../dataset):
     # 5c.2:
     python zero_shot_bioclip.py --splits ../dataset/splits.csv --image-root ../dataset --output-dir results --split val --templates "a photo of {name}." --aliases aliases.csv --only-aliased
 
+# Same steps for BioCLIP 2: add --model bioclip2 (default: bioclip). The CSVs go to
+# <output-dir>/<model> (results/bioclip, results/bioclip2); BioCLIP 2 files also get the
+# prefix zero_shot_bioclip2_..., e.g.
+    python zero_shot_bioclip.py --model bioclip2 --splits ../dataset/splits.csv --image-root ../dataset --output-dir results --split val --limit 2000 --templates "{name}" "a photo of {name}." "a photo of Aves {name}." "a photo of the bird species {name}." --workers 4
+
 Needs: pip install torch torchvision open_clip_torch pandas pillow scikit-learn
-Model: hf-hub:imageomics/bioclip (open_clip). Runs on the CPU (slow), which is why 5a uses --limit 2000.
+Models (open_clip): hf-hub:imageomics/bioclip (--model bioclip, ViT-B/16),
+                    hf-hub:imageomics/bioclip-2 (--model bioclip2, ViT-L/14).
+BioCLIP runs on the CPU (slow, which is why 5a uses --limit 2000); BioCLIP 2 needs a GPU.
 
 Input:  splits.csv (output of make_splits.py) and the photos (--image-root), for 5c also aliases.csv
 
@@ -56,7 +63,8 @@ try:
 except ImportError:      # the metrics below work without torch
     torch = None
 
-MODEL_ID = "hf-hub:imageomics/bioclip"
+MODEL_IDS = {"bioclip": "hf-hub:imageomics/bioclip",
+             "bioclip2": "hf-hub:imageomics/bioclip-2"}
 DEFAULT_TEMPLATE = "a photo of {name}."
 
 
@@ -160,10 +168,10 @@ if torch is not None:
                 return self.preprocess(image.convert("RGB"))
 
 
-def load_model(device: str):
+def load_model(device: str, model_id: str):
     import open_clip
-    model, _, preprocess = open_clip.create_model_and_transforms(MODEL_ID)
-    tokenizer = open_clip.get_tokenizer(MODEL_ID)
+    model, _, preprocess = open_clip.create_model_and_transforms(model_id)
+    tokenizer = open_clip.get_tokenizer(model_id)
     return model.to(device).eval(), preprocess, tokenizer
 
 
@@ -193,7 +201,12 @@ def encode_text(model, tokenizer, names, template, device) -> np.ndarray:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--model", choices=list(MODEL_IDS), default="bioclip",
+                        help="which model to use (default: bioclip)")
     parser.add_argument("--splits", default="splits.csv")
+    parser.add_argument("--output-dir", default=".",
+                        help="root folder of the results; the CSVs go to <output-dir>/<model> "
+                             "(results/bioclip, results/bioclip2)")
     parser.add_argument("--split", choices=["train", "val", "test"], default="val")
     parser.add_argument("--image-root", default=".", help="folder that contains images/")
     parser.add_argument("--templates", nargs="+", default=[DEFAULT_TEMPLATE],
@@ -218,6 +231,8 @@ def main() -> None:
     if torch is None:
         raise SystemExit("PyTorch is not installed: pip install torch torchvision open_clip_torch")
 
+    args.output_dir = os.path.join(args.output_dir, args.model)
+    os.makedirs(args.output_dir, exist_ok=True)
     df, class_names = load_split(args.splits, args.split, args.limit, args.seed, args.image_root)
     aliases = load_aliases(args.aliases, class_names) if args.aliases else {}
     if args.only_aliased:
@@ -232,8 +247,8 @@ def main() -> None:
     print(f"Split: {args.split}   photos: {len(df)}   classes: {len(class_names)}")
 
     device = args.device or ("cuda" if torch.cuda.is_available() else "cpu")
-    model, preprocess, tokenizer = load_model(device)
-    print(f"Device: {device}. Encoding photos...")
+    model, preprocess, tokenizer = load_model(device, MODEL_IDS[args.model])
+    print(f"Model: {MODEL_IDS[args.model]}. Device: {device}. Encoding photos...")
     image_features = encode_images(model, preprocess, list(df["path"]), device, args.batch_size, args.workers)
 
     prompt_names = [aliases.get(n, n) for n in class_names]
@@ -256,7 +271,8 @@ def main() -> None:
         out["pred_top5"] = [";".join(row) for row in names[top5]]
         out["correct_top1"] = top5[:, 0] == labels
         suffix = ("_aliased_only" if args.only_aliased else "") + ("_baseline" if args.baseline else "_aliases" if aliases else "")
-        path = f"zero_shot_{args.split}_t{i}{suffix}.csv"
+        prefix = "zero_shot" if args.model == "bioclip" else f"zero_shot_{args.model}"
+        path = os.path.join(args.output_dir, f"{prefix}_{args.split}_t{i}{suffix}.csv")
         out.to_csv(path, index=False, encoding="utf-8-sig")
         print(f"  saved: {path}")
 

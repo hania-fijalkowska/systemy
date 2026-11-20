@@ -1,18 +1,24 @@
 """
 Fine-tune an image classifier (ViT-B/16 pretrained on ImageNet) on the bird photos.
 
+Where the results go: --run-name NAME writes to runs/<family>/NAME, where <family> is
+"bioclip" or "bioclip2" (for --model bioclip / bioclip2) and "vit" for every timm model.
+Use the same --model and --run-name again for --resume and --final-test.
+(--output-dir PATH sets the folder directly instead, e.g. for a quick check.)
+
 Usage (quick check, a few minutes, also works without a GPU):
     python train_classifier.py --limit-train 512 --limit-val 256 --epochs 1 --batch-size 16 --workers 2 --output-dir runs/check
 
-Usage (real run on the cluster):
-    python train_classifier.py --epochs 15 --batch-size 128 --workers 8 --output-dir runs/vit_b16
+Usage (real run on the cluster, results in runs/vit/vit_b16):
+    python train_classifier.py --epochs 15 --batch-size 128 --workers 8 --run-name vit_b16
 
 After training, evaluate the best model once on the test set (do this only once per final model):
-    python train_classifier.py --output-dir runs/vit_b16 --final-test --epochs 0
+    python train_classifier.py --run-name vit_b16 --final-test --epochs 0
 
 Usage (BioCLIP, same protocol; the classifier starts from the zero-shot text vectors):
-    python train_classifier.py --model bioclip --output-dir runs/bioclip_b16
-    (higher resolution: add --image-size 384; use the same value again with --final-test)
+    python train_classifier.py --model bioclip --run-name bioclip_b16          (-> runs/bioclip/bioclip_b16)
+    python train_classifier.py --model bioclip2 --image-size 336 --run-name bioclip2_336_lr5e-6 --lr 5e-6
+    (higher resolution: add --image-size; use the same value again with --final-test)
 
 Needs: torch, torchvision, timm, pandas, pillow (and open_clip_torch for BioCLIP)
 
@@ -52,7 +58,21 @@ except ImportError:      # the data and metric code below works without torch
 MODEL_NAME = "vit_base_patch16_224.augreg_in21k_ft_in1k"
 BIOCLIP = "bioclip"                       # value of --model that selects BioCLIP (open_clip)
 BIOCLIP_ID = "hf-hub:imageomics/bioclip"
+BIOCLIP2 = "bioclip2"                     # BioCLIP 2 (ViT-L/14), same code path as BioCLIP
+BIOCLIP2_ID = "hf-hub:imageomics/bioclip-2"
+CLIP_MODELS = {BIOCLIP: (BIOCLIP_ID, "ViT-B-16"), BIOCLIP2: (BIOCLIP2_ID, "ViT-L-14")}
 DEFAULT_TEMPLATE = "a photo of {name}."   # the template chosen on the validation set (step 5)
+TIMM_FAMILY = "vit"                       # runs/<family>/ folder used for every timm model
+
+
+def resolve_output_dir(model: str, run_name, output_dir, runs_dir: str = "runs"):
+    """--output-dir wins; otherwise runs/<family>/<run name>. Returns None when neither is given."""
+    if output_dir:
+        return output_dir
+    if not run_name:
+        return None
+    family = model if model in CLIP_MODELS else TIMM_FAMILY
+    return os.path.join(runs_dir, family, run_name)
 
 
 # ===================================================================== data
@@ -152,14 +172,15 @@ if torch is not None:
             return self.head
 
 
-def build_bioclip(class_names: list, template: str, pretrained: bool, image_size=None):
+def build_bioclip(class_names: list, template: str, pretrained: bool, image_size=None, name: str = BIOCLIP):
     """BioCLIP image encoder + classifier initialised from the text vectors of the species names.
 
     image_size: input resolution. BioCLIP was trained at 224 px; a larger value makes open_clip
     interpolate the position embeddings of the pretrained weights to the new grid of patches.
     """
     import open_clip
-    source = BIOCLIP_ID if pretrained else "ViT-B-16"        # random weights only for a quick check
+    hub_id, plain_name = CLIP_MODELS[name]
+    source = hub_id if pretrained else plain_name             # random weights only for a quick check
     clip, _, _ = open_clip.create_model_and_transforms(source, force_image_size=image_size)
     tokenizer = open_clip.get_tokenizer(source)
     clip.eval()
@@ -180,8 +201,8 @@ def build_bioclip(class_names: list, template: str, pretrained: bool, image_size
 
 def build_model(name: str, class_names: list, pretrained: bool, template: str = DEFAULT_TEMPLATE,
                 image_size=None):
-    if name == BIOCLIP:
-        return build_bioclip(class_names, template, pretrained, image_size)
+    if name in CLIP_MODELS:
+        return build_bioclip(class_names, template, pretrained, image_size, name)
     if image_size:
         raise SystemExit("--image-size works with BioCLIP only; for timm models the resolution "
                          "is part of the model name (e.g. vit_base_patch16_384...).")
@@ -260,9 +281,14 @@ def main() -> None:
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--splits", default="splits.csv")
     parser.add_argument("--image-root", default=".", help="folder that contains images/")
-    parser.add_argument("--output-dir", default="runs/vit_b16")
+    parser.add_argument("--run-name", default=None,
+                        help="name of the run; results go to <runs-dir>/<model family>/<run-name>")
+    parser.add_argument("--runs-dir", default="runs", help="root folder of all runs (default: runs)")
+    parser.add_argument("--output-dir", default=None,
+                        help="result folder given directly (overrides --run-name)")
     parser.add_argument("--model", default=MODEL_NAME,
-                        help=f'timm model name with the weights tag, or "{BIOCLIP}" for BioCLIP (open_clip)')
+                        help=f'timm model name with the weights tag, or "{BIOCLIP}" / "{BIOCLIP2}" '
+                             f'for BioCLIP / BioCLIP 2 (open_clip)')
     parser.add_argument("--template", default=DEFAULT_TEMPLATE,
                         help="BioCLIP only: text template that initialises the classifier from the species names")
     parser.add_argument("--image-size", type=int, default=None,
@@ -289,6 +315,10 @@ def main() -> None:
 
     if torch is None:
         raise SystemExit("PyTorch is not installed.")
+    args.output_dir = resolve_output_dir(args.model, args.run_name, args.output_dir, args.runs_dir)
+    if not args.output_dir:
+        parser.error("give --run-name (results go to runs/<family>/<run-name>) or --output-dir")
+    print(f"Results folder: {args.output_dir}", flush=True)
     os.makedirs(args.output_dir, exist_ok=True)
     random.seed(args.seed)
     np.random.seed(args.seed)

@@ -8,10 +8,14 @@
 #SBATCH --gres=gpu:hopper:1
 #SBATCH --output=%x-%j.out
 
-# Usage:  sbatch train_vit.sh                      (default settings)
-#         sbatch train_vit.sh --epochs 20 --lr 1e-4 --output-dir runs/vit_lr1e-4
+# Usage:  sbatch train_classifier.sh --run-name vit_b16
+#         sbatch train_classifier.sh --model bioclip --run-name bioclip_lr1e-4 --lr 1e-4
+#         sbatch train_classifier.sh --model bioclip2 --image-size 336 --batch-size 64 --run-name bioclip2_336_lr5e-6 --lr 5e-6
 # Everything after the script name is passed on to train_classifier.py.
-# If the job is stopped by the time limit, submit it again with the same --output-dir and add --resume.
+# Results go to runs/<family>/<run-name>, where <family> is vit, bioclip or bioclip2
+# (chosen from --model). Without --model the default timm ViT is trained (family vit).
+# If the job is stopped by the time limit, submit it again with the same --model and
+# --run-name and add --resume. The same two arguments are used with --final-test.
 
 IMAGE=/lustre/software-data/container-images/pytorch_latest.sif
 export PYTHONUSERBASE=$HOME/pylibs

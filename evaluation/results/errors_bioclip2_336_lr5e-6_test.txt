@@ -1,0 +1,59 @@
+Photos: 21063   top-1 accuracy: 90.6%
+
+=== MOST FREQUENT CONFUSIONS (true species -> model's answer) ===
+true                      pred_top1             
+Anser fabalis             Anser serrirostris        17
+Melanitta americana       Melanitta nigra           10
+Stercorarius parasiticus  Stercorarius pomarinus     9
+Anser serrirostris        Anser fabalis              8
+Uria aalge                Uria lomvia                8
+Acrocephalus dumetorum    Acrocephalus palustris     8
+Loxia pytyopsittacus      Loxia curvirostra          7
+Ficedula albicollis       Ficedula hypoleuca         7
+Falco tinnunculus         Falco naumanni             7
+Lyrurus tetrix            Tetrastes bonasia          7
+Iduna rama                Iduna pallida              7
+Lanius borealis           Lanius excubitor           6
+Glareola pratincola       Glareola nordmanni         6
+Cygnus columbianus        Cygnus cygnus              6
+Clanga pomarina           Clanga clanga              6
+
+=== SPECIES WITH THE LOWEST TOP-1 ACCURACY ===
+                         accuracy  photos
+true                                     
+Anser fabalis            0.555556      45
+Calonectris diomedea     0.622222      45
+Ichthyaetus ichthyaetus  0.666667      45
+Aythya marila            0.666667      45
+Anser serrirostris       0.666667      45
+Anthus godlewskii        0.682927      41
+Falco tinnunculus        0.688889      45
+Larus michahellis        0.688889      45
+Larus argentatus         0.688889      45
+Acrocephalus dumetorum   0.688889      45
+Melanitta americana      0.711111      45
+Clanga pomarina          0.711111      45
+Lyrurus tetrix           0.711111      45
+Melanitta stejnegeri     0.711111      45
+Melanitta nigra          0.711111      45
+
+Species with accuracy 0%: 0   above 90%: 291   of 473
+
+=== TOP-1 ACCURACY BY YEAR OF THE PHOTO ===
+      accuracy  photos
+year                  
+2013  0.892562     121
+2014  0.898551     138
+2015  0.927273     220
+2016  0.925926     270
+2017  0.938914     442
+2018  0.887052     363
+2019  0.913514     555
+2020  0.895098    1020
+2021  0.907652    1516
+2022  0.908405    1856
+2023  0.898926    2701
+2024  0.905687    3552
+2025  0.901157    4148
+2026  0.908189    3627
+Photos without a readable year: 0

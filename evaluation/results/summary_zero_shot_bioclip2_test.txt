@@ -1,0 +1,10 @@
+
+=== ..\zero_shot_bioclip\results\bioclip2\zero_shot_bioclip2_test_t1.csv ===
+photos: 21063   species: 473
+top-1: 84.5%   top-5: 95.0%   macro-F1: 0.833
+  tier 1: top-1 85.3%   top-5 95.0%   macro-F1 0.839   (photos 13157, species 293)
+  tier 2: top-1 84.9%   top-5 96.0%   macro-F1 0.840   (photos 4289, species 96)
+  tier 3: top-1 81.3%   top-5 93.8%   macro-F1 0.801   (photos 3617, species 84)
+  Poland (n=227, 132 species):
+    top-1 80.6%  (95% CI 75.0%-85.2%)
+    top-5 93.0%  (95% CI 88.9%-95.6%)
