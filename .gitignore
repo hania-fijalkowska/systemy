@@ -46,3 +46,7 @@ venv/
 # Sensitive files
 .env
 .env.*
+
+# Camera system: database and saved photos
+camera/observations/
+*.db

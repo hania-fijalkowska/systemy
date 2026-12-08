@@ -14,3 +14,7 @@ scikit-learn==1.6.1
 # Figures and statistics (evaluation/figures.ipynb)
 scipy==1.15.2
 matplotlib==3.10.1
+
+# Camera system (camera/)
+opencv-python==5.1.0.95
+ultralytics==8.4.216

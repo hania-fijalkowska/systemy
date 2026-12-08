@@ -50,35 +50,51 @@ from concurrent.futures import ThreadPoolExecutor
 import pandas as pd
 import requests
 
+# GBIF occurrence search configuration.
 OCCURRENCE_URL = "https://api.gbif.org/v1/occurrence/search"
-INAT_DATASET_KEY = "50c9509d-22c7-4a22-a47d-8c48425ef4a7"  # iNaturalist Research-grade Observations
-COL_CHECKLIST_KEY = "7ddf754f-d193-4cc9-b351-99906754a03b"  # Catalogue of Life XR
-PAGE_SIZE = 50
-MAX_OFFSET = 99_000          # GBIF limit for deep paging
-MAX_PAGES_PER_PASS = 60      # upper bound of requests for one species and pass
-SEED = 42
-DEFAULT_PER_SPECIES = 300    # also the limit assumed for selection.csv files made before the "target" column
-OBSERVER_SALT = os.environ.get("OBSERVER_SALT")  # set before running; keep it out of the repository
+INAT_DATASET_KEY = "50c9509d-22c7-4a22-a47d-8c48425ef4a7"
+COL_CHECKLIST_KEY = "7ddf754f-d193-4cc9-b351-99906754a03b"
 
+# Pagination and photo selection parameters.
+PAGE_SIZE = 50
+MAX_OFFSET = 99_000
+MAX_PAGES_PER_PASS = 60
+SEED = 42
+DEFAULT_PER_SPECIES = 300
+
+# Secret used for observer pseudonymisation.
+OBSERVER_SALT = os.environ.get("OBSERVER_SALT")
+
+# Output file and image directory.
 SELECTION_FILE = "selection.csv"
 IMAGE_DIR = "images"
 
-# licence of the photo -> short name; only these are used for training
+# Photo licences accepted for dataset construction.
 ALLOWED_LICENCES = {
     "publicdomain/zero": "CC0",
     "licenses/by": "CC BY",
     "licenses/by-nc": "CC BY-NC",
 }
+
+# Extract supported licence types from Creative Commons URLs.
 LICENCE_PATTERN = re.compile(r"creativecommons\.org/(publicdomain/zero|licenses/by-nc|licenses/by)/")
 
 
-# ===================================================================== select
+# =============================== SELECT ===============================
 
 
 def get_page(session, col_key: str, offset: int, limit: int, extra: dict, retries: int = 5) -> dict:
+    """
+    Retrieve a page of iNaturalist observations containing still images
+    for a given species using the GBIF occurrence search API.
+    Retry failed requests using exponential backoff.
+    Return an empty result if all attempts fail.
+    """
+    # Combine common search filters with pagination and additional query parameters.
     params = {"datasetKey": INAT_DATASET_KEY, "mediaType": "StillImage",
               "taxonKey": col_key, "checklistKey": COL_CHECKLIST_KEY,
               "limit": limit, "offset": offset, **extra}
+
     for attempt in range(retries):
         try:
             response = session.get(OCCURRENCE_URL, params=params, timeout=60)
@@ -216,7 +232,7 @@ def print_selection_summary(selection: pd.DataFrame, per_species: int) -> None:
     print(f"Saved: {SELECTION_FILE}")
 
 
-# =================================================================== download
+# =============================== DOWNLOAD ===============================
 
 
 def photo_id(url: str) -> str:
@@ -307,7 +323,7 @@ def download_photos(args) -> None:
     print("Saved: dataset_metadata.csv, attribution.csv" + (", download_failed.csv" if failed else ""))
 
 
-# ======================================================================= main
+# =============================== MAIN ===============================
 
 
 def main() -> None:
